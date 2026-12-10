@@ -1,52 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="VTmoZO4m5GPwqqd8H3XwzwvCdYH9y6BAl9pK56bgu2A">
+<meta name="description" content="My Global Jobs - Find verified job opportunities in Pakistan, Saudi Arabia, UAE, Qatar, UK, Europe and worldwide.">
+<meta name="keywords" content="My Global Jobs, Pakistan Jobs, Gulf Jobs, Saudi Jobs, UAE Jobs, Qatar Jobs, International Jobs, Airline Careers">
+<meta name="author" content="Shahzad Khan">
+<link rel="canonical" href="https://sk479603-ctrl.github.io/My-Global-Jobs/">
+<meta property="og:title" content="My Global Jobs | International Careers">
+<meta property="og:description" content="Explore job opportunities in Pakistan and worldwide.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#071b35">
 
-<!-- MY GLOBAL JOBS - LATEST JOB ALERTS -->
-<section id="latest-job-alerts" style="padding:35px 15px; background:#f4f8fc; font-family:Arial,sans-serif;">
-  <div style="max-width:850px; margin:auto;">
-    <h2 style="text-align:center; color:#12345a; font-size:28px;">
-      Latest Job Alerts
-    </h2>
-    <p style="text-align:center; color:#555;">
-      Genuine Jobs | Pakistan | Gulf | International
-    </p>
+<title>My Global Jobs | Pakistan & International Careers</title>
 
-    <div style="background:white; border:1px solid #dce5ef; border-radius:12px; padding:22px; margin-top:22px; box-shadow:0 3px 12px rgba(0,0,0,0.06);">
-      <span style="background:#e2f5e8; color:#16733a; padding:6px 10px; border-radius:5px; font-size:13px;">
-        Official Employer Vacancy
-      </span>
+<style>
+:root{
+  --navy:#071b35;
+  --blue:#123f70;
+  --gold:#f2bd45;
+  --light:#f4f7fb;
+  --white:#ffffff;
+  --text:#17263b;
+  --muted:#66758a;
+  --green:#087d55;
+  --border:#e2e8f0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+.container{width:min(1160px,92%);margin:auto}
+header{
+  background:var(--navy);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 3px 15px #0002;
+}
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  padding:13px 0;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:52px;height:52px;
+  object-fit:contain;
+  background:white;
+  border-radius:12px;
+  padding:4px;
+}
+.brand h1{font-size:21px;line-height:1.2}
+.brand small{color:#d7e4f4;font-size:11px}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{font-size:13px;color:#fff;font-weight:bold}
+nav a:hover{color:var(--gold)}
+.hero{
+  background:linear-gradient(125deg,#071b35,#174b7d);
+  color:white;
+  padding:65px 0 55px;
+}
+.hero-content{max-width:760px}
+.eyebrow{
+  display:inline-block;
+  background:#ffffff18;
+  border:1px solid #ffffff35;
+  color:var(--gold);
+  padding:6px 13px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:bold;
+}
+.hero h2{
+  font-size:clamp(32px,6vw,52px);
+  line-height:1.15;
+  margin:17px 0;
+}
+.hero p{color:#e0eafa;font-size:16px;max-width:680px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{
+  display:inline-block;
+  border:0;
+  border-radius:8px;
+  padding:11px 19px;
+  font-weight:bold;
+  cursor:pointer;
+  text-align:center;
+}
+.btn-gold{background:var(--gold);color:#14243a}
+.btn-outline{border:1px solid #ffffff80;color:white}
+.btn-blue{background:var(--blue);color:white}
+.btn-green{background:var(--green);color:white}
+.search-wrap{
+  margin-top:-24px;
+  position:relative;
+  z-index:2;
+}
+.search-box{
+  display:flex;
+  gap:10px;
+  background:white;
+  padding:13px;
+  border-radius:13px;
+  box-shadow:0 7px 28px #12243b18;
+}
+.search-box input{
+  flex:1;min-width:0;
+  border:1px solid var(--border);
+  padding:12px;
+  border-radius:7px;
+  outline:none;
+}
+section{padding:48px 0}
+.section-heading{margin-bottom:24px}
+.section-heading h2{font-size:27px;color:var(--navy)}
+.section-heading p{color:var(--muted);font-size:14px}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:27px;
+}
+.stat{
+  background:white;
+  border:1px solid var(--border);
+  padding:19px;
+  border-radius:12px;
+  text-align:center;
+}
+.stat strong{display:block;color:var(--blue);font-size:23px}
+.stat span{font-size:12px;color:var(--muted)}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+.card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:20px;
+  box-shadow:0 3px 12px #12243b08;
+  transition:.2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px #12243b12}
+.card h3{font-size:17px;color:var(--navy);margin-bottom:7px}
+.card p{font-size:13px;color:var(--muted);margin-bottom:12px}
+.card .btn{font-size:12px;padding:9px 13px}
+.card-icon{
+  font-size:27px;
+  margin-bottom:8px;
+}
+.tag{
+  display:inline-block;
+  font-size:10px;
+  padding:4px 8px;
+  border-radius:20px;
+  background:#eaf1f9;
+  color:#194b7a;
+  margin-bottom:10px;
+  font-weight:bold;
+}
+.jobs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.job-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:19px;
+}
+.job-card h3{color:var(--navy);font-size:17px}
+.job-card p{font-size:13px;color:var(--muted);margin:7px 0 13px}
+.job-card .btn{font-size:12px}
+.notice{
+  background:#fff8e7;
+  border:1px solid #f3dda4;
+  border-radius:10px;
+  padding:14px 17px;
+  font-size:13px;
+  color:#6d521b;
+  margin-top:18px;
+}
+.form-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  align-items:start;
+}
+.form-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:23px;
+}
+.form-card label{
+  display:block;
+  font-size:12px;
+  font-weight:bold;
+  margin:12px 0 5px;
+}
+.form-card input,.form-card select,.form-card textarea{
+  width:100%;
+  padding:11px;
+  border:1px solid #d8e0eb;
+  border-radius:7px;
+  outline:none;
+}
+.form-card textarea{min-height:110px;resize:vertical}
+.form-card input:focus,.form-card textarea:focus{border-color:#3476b5}
+.form-card button{margin-top:15px;width:100%}
+.founder{
+  display:flex;
+  align-items:center;
+  gap:24px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:24px;
+}
+.profile{
+  width:115px;height:115px;
+  object-fit:cover;
+  border-radius:50%;
+  border:4px solid #e8eef6;
+  background:#eaf0f7;
+}
+.founder h3{font-size:22px;color:var(--navy)}
+.founder p{font-size:14px;color:var(--muted)}
+.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+footer{
+  background:var(--navy);
+  color:white;
+  padding:35px 0;
+  text-align:center;
+}
+footer p{font-size:12px;color:#cbd8e8;margin:5px 0}
+.footer-links{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;margin:15px 0}
+.footer-links a{font-size:12px;color:#fff}
+.hidden{display:none!important}
+.empty{padding:20px;color:var(--muted);text-align:center;grid-column:1/-1}
+@media(max-width:800px){
+  .topbar{align-items:flex-start;flex-direction:column}
+  nav{gap:12px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .hero{padding:45px 0}
+  .grid,.jobs-grid,.form-layout{grid-template-columns:1fr}
+  .search-box{flex-direction:column}
+  .founder{flex-direction:column;text-align:center}
+  .contact-links{justify-content:center}
+  .brand h1{font-size:18px}
+  nav a{font-size:12px}
+}
+</style>
+</head>
 
-      <h3 style="color:#12345a; margin-top:15px;">
-        Senior Planning And Budget Specialist
-      </h3>
+<body>
 
-      <p><strong>Organization:</strong> Islamic Development Bank (IsDB)</p>
-      <p><strong>Country:</strong> Saudi Arabia</p>
-      <p><strong>Location:</strong> Jeddah</p>
-      <p><strong>Contract:</strong> Fixed Term</p>
-      <p><strong>Closing Date:</strong> 24 December 2026</p>
+<header>
+  <div class="container topbar">
+    <a class="brand" href="#home">
+      <img class="logo" src="logo.png" alt="My Global Jobs Logo"
+           onerror="this.style.display='none'">
+      <div>
+        <h1>MY GLOBAL JOBS</h1>
+        <small>Pakistan • Gulf • Worldwide Careers</small>
+      </div>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#jobs">Job Links</a>
+      <a href="#post-job">Post a Job</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-      <h4 style="color:#12345a;">Eligibility Requirements</h4>
-      <ul style="line-height:1.8; color:#444;">
-        <li>Master's degree in Finance, Accounting, Business Administration or related discipline.</li>
-        <li>Minimum 8 years of budgeting and performance monitoring experience.</li>
-        <li>English language is mandatory.</li>
-        <li>Knowledge of SAP is required.</li>
-      </ul>
-
-      <p style="color:#a35b00; font-size:14px;">
-        Salary: Not disclosed in the official vacancy.
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">YOUR CAREER • YOUR FUTURE</span>
+      <h2>Find Your Next Opportunity Around the World</h2>
+      <p>
+        Explore official career portals and job opportunities in Pakistan,
+        Saudi Arabia, United Arab Emirates, Qatar, United Kingdom, Europe
+        and other countries.
       </p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#jobs">Explore Job Links</a>
+        <a class="btn btn-outline" href="#post-job">Submit Job Advertisement</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>PK</strong><span>Pakistan Jobs</span></div>
+      <div class="stat"><strong>GCC</strong><span>Gulf Opportunities</span></div>
+      <div class="stat"><strong>UK / EU</strong><span>International Careers</span></div>
+      <div class="stat"><strong>Global</strong><span>Worldwide Resources</span></div>
+    </div>
+  </div>
+</section>
 
-      <a href="https://careers.isdb.org/job/Senior-Planning-And-Budget-Specialist/1378583055/"
-         target="_blank" rel="noopener noreferrer"
-         style="display:inline-block; background:#087b45; color:white; padding:12px 22px; border-radius:7px; text-decoration:none; font-weight:bold; margin-top:12px;">
-        Apply on Official Website
-      </a>
+<div class="container search-wrap">
+  <div class="search-box">
+    <input id="searchInput" type="search"
+      placeholder="Search country, company, airline or job category..."
+      aria-label="Search jobs">
+    <button class="btn btn-blue" type="button" onclick="searchSite()">Search</button>
+  </div>
+</div>
 
-      <p style="font-size:12px; color:#777; margin-top:15px;">
-        Always check the official employer website before applying.
-        My Global Jobs does not guarantee employment.
+<section id="categories">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Explore Job Categories</h2>
+      <p>Find career resources according to your field and destination.</p>
+    </div>
+    <div class="grid searchable-list">
+
+      <article class="card searchable">
+        <div class="card-icon">🇵🇰</div>
+        <span class="tag">PAKISTAN</span>
+        <h3>Pakistan Government Jobs</h3>
+        <p>Federal government, public departments and national vacancies.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://njp.gov.pk/">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🏔️</div>
+        <span class="tag">KPK</span>
+        <h3>Khyber Pakhtunkhwa Jobs</h3>
+        <p>Provincial public service and government recruitment.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.kppsc.gov.pk/">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🇸🇦</div>
+        <span class="tag">SAUDI ARABIA</span>
+        <h3>Saudi Arabia Jobs</h3>
+        <p>Explore Saudi employers and official career opportunities.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.hrdf.org.sa/">Explore Careers</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🇦🇪</div>
+        <span class="tag">UNITED ARAB EMIRATES</span>
+        <h3>UAE Jobs</h3>
+        <p>Career resources for Dubai, Abu Dhabi and other Emirates.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://u.ae/en/information-and-services/jobs">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🇶🇦</div>
+        <span class="tag">QATAR</span>
+        <h3>Qatar Jobs</h3>
+        <p>Explore employment resources and opportunities in Qatar.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.linkedin.com/jobs/search/?location=Qatar">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🇬🇧</div>
+        <span class="tag">UNITED KINGDOM</span>
+        <h3>UK Jobs</h3>
+        <p>Search opportunities and official UK employment resources.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://findajob.dwp.gov.uk/">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🇪🇺</div>
+        <span class="tag">EUROPE</span>
+        <h3>Europe Jobs</h3>
+        <p>Explore European employment and mobility resources.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://eures.europa.eu/">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🌍</div>
+        <span class="tag">WORLDWIDE</span>
+        <h3>International Jobs</h3>
+        <p>Search global employment opportunities by country and profession.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.linkedin.com/jobs/">Explore Jobs</a>
+      </article>
+
+      <article class="card searchable">
+        <div class="card-icon">🛂</div>
+        <span class="tag">OVERSEAS EMPLOYMENT</span>
+        <h3>Pakistan OEC</h3>
+        <p>Overseas Employment Corporation official recruitment resources.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://oec.gov.pk/">Explore Jobs</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="jobs" style="background:#eaf0f7">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Official Career & Apply Links</h2>
+      <p>Use these employer and government career pages to check current vacancies.</p>
+    </div>
+
+    <div class="jobs-grid searchable-list">
+
+      <article class="job-card searchable">
+        <span class="tag">SAUDI ARABIA • AIRLINE</span>
+        <h3>Saudia Group Careers</h3>
+        <p>Official careers and recruitment information for Saudia Group.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://careers.saudia.com/">Official Apply Page</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">UAE • AIRLINE</span>
+        <h3>Emirates Group Careers</h3>
+        <p>Explore cabin crew, airport, engineering and corporate careers.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.emiratesgroupcareers.com/">Official Apply Page</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">QATAR • AIRLINE</span>
+        <h3>Qatar Airways Careers</h3>
+        <p>Check airline, airport, customer service and other vacancies.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://careers.qatarairways.com/">Official Apply Page</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">UAE • AIRLINE</span>
+        <h3>Etihad Airways Careers</h3>
+        <p>Official careers portal for Etihad Airways positions.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://careers.etihad.com/">Official Apply Page</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">SAUDI ARABIA • AIRLINE</span>
+        <h3>flynas Careers</h3>
+        <p>Visit the official flynas website for career information.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.flynas.com/">Official Website</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">SAUDI ARABIA • AVIATION</span>
+        <h3>Riyadh Air Careers</h3>
+        <p>Explore the official Riyadh Air website and career information.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.riyadhair.com/">Official Website</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">PAKISTAN • OVERSEAS</span>
+        <h3>Overseas Employment Corporation</h3>
+        <p>Official overseas recruitment announcements and application details.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://oec.gov.pk/">Official Apply Portal</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">PAKISTAN • GOVERNMENT</span>
+        <h3>National Jobs Portal</h3>
+        <p>Federal government jobs and recruitment information.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://njp.gov.pk/">Official Apply Portal</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">KPK • GOVERNMENT</span>
+        <h3>KP Public Service Commission</h3>
+        <p>Provincial recruitment notices and application information.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.kppsc.gov.pk/">Official Website</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">UNITED KINGDOM</span>
+        <h3>UK Government Find a Job</h3>
+        <p>Search vacancies through the official UK government job service.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://findajob.dwp.gov.uk/">Search Jobs</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">EUROPE</span>
+        <h3>EURES European Jobs</h3>
+        <p>European employment services and job mobility information.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://eures.europa.eu/">Explore Careers</a>
+      </article>
+
+      <article class="job-card searchable">
+        <span class="tag">WORLDWIDE</span>
+        <h3>LinkedIn International Jobs</h3>
+        <p>Search worldwide vacancies and employer listings.</p>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://www.linkedin.com/jobs/">Search Jobs</a>
+      </article>
+
+    </div>
+
+    <div class="notice">
+      <strong>Important:</strong> These are career portals and job-search resources,
+      not promises of currently open vacancies. Always check the employer's
+      official advertisement, deadline, eligibility and application instructions.
+    </div>
+  </div>
+</section>
+
+<section id="post-job">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Submit a Job Advertisement</h2>
+      <p>Employers and recruiters can send job details for review.</p>
+    </div>
+
+    <div class="form-layout">
+      <div>
+        <h3 style="color:var(--navy);margin-bottom:10px">Advertise an Opportunity</h3>
+        <p style="color:var(--muted);font-size:14px">
+          Submit genuine job information with an official application link.
+          Every submission is reviewed before it is published on My Global Jobs.
+        </p>
+        <div class="notice">
+          Job advertisements are not published automatically.
+          The website owner reviews submitted information first.
+        </div>
+      </div>
+
+      <form class="form-card" id="jobForm">
+        <label for="company">Company / Employer Name *</label>
+        <input id="company" required placeholder="Company name">
+
+        <label for="title">Job Title *</label>
+        <input id="title" required placeholder="Job position">
+
+        <label for="country">Country *</label>
+        <select id="country" required>
+          <option value="">Select country</option>
+          <option>Pakistan</option>
+          <option>Saudi Arabia</option>
+          <option>United Arab Emirates</option>
+          <option>Qatar</option>
+          <option>Oman</option>
+          <option>Kuwait</option>
+          <option>Bahrain</option>
+          <option>United Kingdom</option>
+          <option>Europe</option>
+          <option>Other</option>
+        </select>
+
+        <label for="city">City</label>
+        <input id="city" placeholder="City">
+
+        <label for="salary">Salary / Package</label>
+        <input id="salary" placeholder="As stated by employer">
+
+        <label for="deadline">Application Deadline</label>
+        <input id="deadline" type="date">
+
+        <label for="apply">Official Application URL *</label>
+        <input id="apply" type="url" required placeholder="https://...">
+
+        <label for="description">Job Details *</label>
+        <textarea id="description" required
+          placeholder="Eligibility, experience, qualifications and job details"></textarea>
+
+        <label for="sender">Your Name *</label>
+        <input id="sender" required placeholder="Your name">
+
+        <label for="contact">Your Contact Details *</label>
+        <input id="contact" required placeholder="Email or phone number">
+
+        <label style="display:flex;gap:9px;align-items:flex-start">
+          <input type="checkbox" id="truth" required style="width:auto;margin-top:4px">
+          <span>I confirm that the job information is genuine and accurate.</span>
+        </label>
+
+        <button type="submit" class="btn btn-green">Send Advertisement for Review</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="background:#eaf0f7">
+  <div class="container">
+    <div class="section-heading">
+      <h2>About My Global Jobs</h2>
+      <p>A job information and career-resource platform.</p>
+    </div>
+    <div class="card">
+      <h3>Our Mission</h3>
+      <p>
+        My Global Jobs shares job information and official recruitment resources
+        for Pakistan and international destinations, including Gulf countries,
+        the United Kingdom and Europe.
+      </p>
+      <p>
+        We aim to help job seekers find original employer websites and
+        application information. We do not guarantee employment or selection.
+      </p>
+      <p>
+        Applicants should verify vacancies, recruitment fees, visa requirements
+        and employer details before applying.
       </p>
     </div>
   </div>
 </section>
-<!-- END MY GLOBAL JOBS -->
+
+<section id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Founder & Contact</h2>
+      <p>Connect with My Global Jobs.</p>
+    </div>
+
+    <div class="founder">
+      <img src="profile.jpg" alt="Shahzad Khan"
+           class="profile" onerror="this.style.display='none'">
+      <div>
+        <h3>SHAHZAD KHAN</h3>
+        <p><strong>Founder | Owner & Management</strong></p>
+        <p>My Global Jobs</p>
+        <div class="contact-links">
+          <a class="btn btn-green" target="_blank" rel="noopener"
+             href="https://wa.me/923129438890">WhatsApp: 0312 9438890</a>
+          <a class="btn btn-blue" target="_blank" rel="noopener"
+             href="https://www.facebook.com/share/1FUknMYqmB/">Facebook Page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="owner" style="padding-top:0">
+  <div class="container">
+    <div class="card">
+      <h3>Website Owner Management</h3>
+      <p>Only the owner with authorized GitHub account access can edit website files.</p>
+      <div class="contact-links">
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://github.com/sk479603-ctrl/My-Global-Jobs/edit/main/index.html">
+           Edit Website
+        </a>
+        <a class="btn btn-blue" target="_blank" rel="noopener"
+           href="https://github.com/sk479603-ctrl/My-Global-Jobs/upload/main">
+           Upload Logo / Photo
+        </a>
+        <a class="btn btn-outline" style="background:#fff;color:#123f70;border-color:#123f70"
+           target="_blank" rel="noopener"
+           href="https://github.com/sk479603-ctrl/My-Global-Jobs">
+           GitHub Repository
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <h2>MY GLOBAL JOBS</h2>
+    <p>Pakistan • Gulf • UK • Europe • Worldwide</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#jobs">Job Links</a>
+      <a href="#post-job">Post a Job</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p>
+      My Global Jobs is an independent job information platform.
+      We are not an employment agency or government department.
+    </p>
+    <p>We do not guarantee jobs, interviews, visas or employment.</p>
+    <p>© <span id="year"></span> My Global Jobs. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function searchSite(){
+  const input = document.getElementById("searchInput");
+  const query = input.value.trim().toLowerCase();
+  const items = document.querySelectorAll(".searchable");
+  let count = 0;
+
+  items.forEach(function(item){
+    const match = item.textContent.toLowerCase().includes(query);
+    item.classList.toggle("hidden", !match);
+    if(match) count++;
+  });
+
+  let oldMessage = document.getElementById("searchMessage");
+  if(oldMessage) oldMessage.remove();
+
+  const message = document.createElement("p");
+  message.id = "searchMessage";
+  message.style.cssText = "padding:12px;text-align:center;color:#66758a;font-size:13px";
+  message.textContent = query
+    ? count + " matching results found."
+    : "Showing all job resources.";
+
+  document.getElementById("categories").querySelector(".container")
+    .appendChild(message);
+}
+
+document.getElementById("searchInput").addEventListener("input", searchSite);
+
+document.getElementById("jobForm").addEventListener("submit", function(event){
+  event.preventDefault();
+
+  const fields = [
+    ["Company", "company"],
+    ["Job Title", "title"],
+    ["Country", "country"],
+    ["City", "city"],
+    ["Salary", "salary"],
+    ["Deadline", "deadline"],
+    ["Official Apply URL", "apply"],
+    ["Job Details", "description"],
+    ["Submitted By", "sender"],
+    ["Contact", "contact"]
+  ];
+
+  let message = "NEW JOB ADVERTISEMENT SUBMISSION - MY GLOBAL JOBS\n\n";
+
+  fields.forEach(function(field){
+    const value = document.getElementById(field[1]).value.trim();
+    message += field[0] + ": " + (value || "Not provided") + "\n\n";
+  });
+
+  message += "Truthfulness confirmed by submitter.";
+
+  const whatsappURL =
+    "https://wa.me/923129438890?text=" + encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank", "noopener");
+});
+</script>
+
+</body>
+</html>
