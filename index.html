@@ -5,654 +5,502 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#063d2b">
-<meta name="description" content="My Global Jobs shares links to genuine job opportunities and official application portals in Pakistan, the Gulf and worldwide.">
+<meta name="description" content="My Global Jobs - Pakistan, Gulf and worldwide job opportunities. Find jobs and apply online.">
 <meta name="robots" content="index,follow">
 <meta name="google-site-verification" content="VTmoZO4m5GPwqqd8H3XwzwvCdYH9y6BAl9pK56bgu2A">
 <link rel="canonical" href="https://sk479603-ctrl.github.io/My-Global-Jobs/">
 <title>My Global Jobs | Pakistan, Gulf & Worldwide Careers</title>
 
 <style>
-:root {
-  --deep:#063d2b;
-  --green:#087443;
-  --lime:#b7ef75;
-  --mint:#eafff0;
-  --gold:#f5d77b;
-  --ink:#18352a;
-  --muted:#61766b;
-  --white:#fff;
+:root{
+--deep:#063d2b;
+--green:#087443;
+--lime:#b7ef75;
+--mint:#eafff0;
+--ink:#18352a;
+--muted:#61766b;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--ink);
-  background:#f3fbf5;
-  line-height:1.6;
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+color:var(--ink);
+background:#f3fbf5;
+line-height:1.6;
 }
 a{color:inherit}
 .topbar{
-  background:#042d20;
-  color:#dff9e7;
-  text-align:center;
-  padding:8px 14px;
-  font-size:13px;
-  letter-spacing:.2px;
+background:#042d20;
+color:#dff9e7;
+text-align:center;
+padding:8px;
+font-size:13px;
 }
 header{
-  position:relative;
-  overflow:hidden;
-  color:white;
-  background:
-    radial-gradient(circle at 85% 20%,rgba(183,239,117,.23),transparent 28%),
-    linear-gradient(135deg,#042d20 0%,#075b39 55%,#0b8a50 100%);
-  padding:28px 18px 58px;
+color:white;
+background:
+radial-gradient(circle at 85% 20%,#b7ef7540,transparent 28%),
+linear-gradient(135deg,#042d20,#075b39 60%,#0b8a50);
+padding:28px 16px 55px;
+text-align:center;
 }
-header:after{
-  content:"";
-  position:absolute;
-  width:360px;
-  height:360px;
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:50%;
-  right:-120px;
-  bottom:-230px;
-  box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025);
-}
-.head-inner{
-  max-width:1120px;
-  margin:auto;
-  position:relative;
-  z-index:1;
-  text-align:center;
-}
+.head-inner{max-width:1120px;margin:auto}
 .logo-wrap{
-  width:112px;
-  height:112px;
-  margin:0 auto 13px;
-  border-radius:27px;
-  background:#fff;
-  display:grid;
-  place-items:center;
-  box-shadow:0 12px 32px #001d1466;
-  overflow:hidden;
+width:112px;height:112px;
+margin:0 auto 13px;
+border-radius:27px;
+background:white;
+display:grid;
+place-items:center;
+overflow:hidden;
+box-shadow:0 12px 32px #001d1466;
 }
-.logo-wrap img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-}
+.logo-wrap img{width:100%;height:100%;object-fit:contain}
 .logo-fallback{
-  display:none;
-  color:var(--green);
-  font-size:28px;
-  font-weight:900;
-  letter-spacing:-2px;
+display:none;color:var(--green);
+font-size:28px;font-weight:900;
 }
 h1{
-  font-size:clamp(30px,6vw,52px);
-  line-height:1.1;
-  margin:8px 0;
-  color:white;
-  letter-spacing:-1.5px;
+font-size:clamp(30px,6vw,52px);
+line-height:1.1;margin:8px 0;
+letter-spacing:-1.5px;
 }
-.tagline{
-  max-width:700px;
-  margin:12px auto 22px;
-  color:#e3f9e9;
-  font-size:16px;
-}
+.tagline{max-width:700px;margin:12px auto 22px;color:#e3f9e9}
 .hero-actions{
-  display:flex;
-  justify-content:center;
-  gap:12px;
-  flex-wrap:wrap;
+display:flex;justify-content:center;
+gap:12px;flex-wrap:wrap;
 }
 .btn{
-  display:inline-block;
-  text-decoration:none;
-  font-weight:800;
-  border-radius:999px;
-  padding:12px 22px;
-  transition:.2s;
+display:inline-block;text-decoration:none;
+font-weight:800;border-radius:999px;
+padding:12px 22px;
 }
-.btn-primary{
-  background:var(--lime);
-  color:#123820;
-  box-shadow:0 6px 18px #001e1450;
-}
-.btn-outline{
-  border:1px solid #c8f5d6;
-  color:#fff;
-  background:#ffffff12;
-}
-.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--lime);color:#123820}
+.btn-outline{border:1px solid #c8f5d6;color:white}
 nav{
-  position:sticky;
-  top:0;
-  z-index:10;
-  background:#fff;
-  box-shadow:0 5px 18px #063d2b12;
+position:sticky;top:0;z-index:10;
+background:white;
+box-shadow:0 5px 18px #063d2b12;
 }
 .nav-inner{
-  max-width:1120px;
-  margin:auto;
-  display:flex;
-  justify-content:center;
-  gap:8px;
-  flex-wrap:wrap;
-  padding:10px 14px;
+max-width:1120px;margin:auto;
+display:flex;justify-content:center;
+gap:8px;flex-wrap:wrap;padding:10px;
 }
 nav a{
-  text-decoration:none;
-  color:#174c35;
-  font-size:14px;
-  font-weight:800;
-  padding:8px 13px;
-  border-radius:999px;
+text-decoration:none;color:#174c35;
+font-size:14px;font-weight:800;
+padding:8px 13px;border-radius:999px;
 }
-nav a:hover{
-  background:var(--mint);
-  color:#087443;
-}
-main{
-  max-width:1120px;
-  margin:auto;
-  padding:30px 16px 70px;
-}
+nav a:hover{background:var(--mint)}
+main{max-width:1120px;margin:auto;padding:30px 16px 70px}
 .welcome{
-  background:linear-gradient(110deg,#fff,#e9faed);
-  border:1px solid #d6efdc;
-  border-radius:22px;
-  padding:24px;
-  margin-bottom:30px;
-  box-shadow:0 12px 30px #0b63300b;
+background:linear-gradient(110deg,#fff,#e9faed);
+border:1px solid #d6efdc;
+border-radius:22px;padding:24px;
+margin-bottom:30px;
+box-shadow:0 12px 30px #0b63300b;
 }
-.welcome h2{
-  margin:0 0 7px;
-  color:#075b39;
-  font-size:25px;
-}
-.welcome p{
-  margin:0;
-  color:#506b5b;
-}
+.welcome h2{margin:0 0 7px;color:#075b39}
+.welcome p{margin:0;color:#506b5b}
 .section-head{
-  display:flex;
-  align-items:end;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
-  margin:34px 0 16px;
+display:flex;align-items:end;
+justify-content:space-between;
+gap:15px;flex-wrap:wrap;
+margin:34px 0 16px;
 }
-.section-head h2{
-  margin:0;
-  color:#075b39;
-  font-size:25px;
-}
-.section-head p{
-  margin:0;
-  color:var(--muted);
-  font-size:14px;
-}
+.section-head h2{margin:0;color:#075b39;font-size:25px}
+.section-head p{margin:0;color:var(--muted);font-size:14px}
 .search-panel{
-  background:#fff;
-  border:1px solid #dcefe1;
-  border-radius:18px;
-  padding:16px;
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  box-shadow:0 8px 24px #0b633008;
+background:white;border:1px solid #dcefe1;
+border-radius:18px;padding:16px;
+display:flex;gap:10px;flex-wrap:wrap;
+box-shadow:0 8px 24px #0b633008;
 }
 .search-panel input,.search-panel select{
-  flex:1;
-  min-width:180px;
-  border:1px solid #cfe3d4;
-  border-radius:12px;
-  padding:13px 14px;
-  font-size:15px;
-  outline:none;
-  background:#fbfffc;
-}
-.search-panel input:focus,.search-panel select:focus{
-  border-color:#0b8b50;
-  box-shadow:0 0 0 3px #0b8b5018;
+flex:1;min-width:180px;
+border:1px solid #cfe3d4;
+border-radius:12px;padding:13px;
+font-size:15px;background:#fbfffc;
 }
 .search-panel button{
-  border:0;
-  border-radius:12px;
-  background:#087443;
-  color:white;
-  font-weight:800;
-  padding:0 23px;
-  cursor:pointer;
+border:0;border-radius:12px;
+background:#087443;color:white;
+font-weight:800;padding:0 23px;
+cursor:pointer;
 }
 .grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:16px;
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:16px;
 }
 .job-card{
-  background:#fff;
-  border:1px solid #dcefe1;
-  border-radius:18px;
-  padding:19px;
-  box-shadow:0 8px 24px #0b633008;
-  display:flex;
-  flex-direction:column;
-  min-height:205px;
-  transition:.2s;
+background:white;border:1px solid #dcefe1;
+border-radius:18px;padding:19px;
+box-shadow:0 8px 24px #0b633008;
+display:flex;flex-direction:column;
+min-height:220px;transition:.2s;
 }
 .job-card:hover{
-  transform:translateY(-4px);
-  box-shadow:0 14px 30px #0b633018;
-  border-color:#a9dcb7;
+transform:translateY(-4px);
+box-shadow:0 14px 30px #0b633018;
+border-color:#a9dcb7;
 }
 .card-top{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  margin-bottom:10px;
+display:flex;align-items:center;
+gap:12px;margin-bottom:10px;
 }
 .card-icon{
-  width:44px;
-  height:44px;
-  flex:0 0 44px;
-  border-radius:14px;
-  background:#e7f8eb;
-  display:grid;
-  place-items:center;
-  font-size:22px;
+width:44px;height:44px;flex:0 0 44px;
+border-radius:14px;background:#e7f8eb;
+display:grid;place-items:center;font-size:22px;
 }
 .job-card h3{
-  margin:0;
-  color:#075b39;
-  font-size:17px;
-  line-height:1.25;
+margin:0;color:#075b39;
+font-size:17px;line-height:1.3;
 }
 .job-card p{
-  margin:0 0 15px;
-  color:#62766a;
-  font-size:14px;
-  flex:1;
+margin:0 0 15px;color:#62766a;
+font-size:14px;flex:1;
 }
 .apply{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  text-decoration:none;
-  background:#087443;
-  color:#fff;
-  padding:10px 14px;
-  border-radius:10px;
-  font-weight:800;
-  font-size:14px;
+display:inline-flex;align-items:center;
+justify-content:center;text-decoration:none;
+background:#087443;color:white;
+padding:10px 14px;border-radius:10px;
+font-weight:800;font-size:14px;
 }
 .apply:hover{background:#045a35}
 .notice{
-  margin-top:25px;
-  background:#fff9e8;
-  border:1px solid #f2dfaa;
-  border-left:5px solid #e4b83d;
-  padding:17px 19px;
-  border-radius:14px;
-  color:#665326;
-  font-size:14px;
+margin-top:25px;background:#fff9e8;
+border:1px solid #f2dfaa;
+border-left:5px solid #e4b83d;
+padding:17px 19px;border-radius:14px;
+color:#665326;font-size:14px;
 }
 .contact{
-  margin-top:42px;
-  border-radius:24px;
-  padding:30px 22px;
-  text-align:center;
-  color:#fff;
-  background:
-    radial-gradient(circle at 90% 10%,#ffffff22,transparent 25%),
-    linear-gradient(135deg,#042d20,#087443);
-  box-shadow:0 15px 35px #063d2b25;
+margin-top:42px;border-radius:24px;
+padding:30px 22px;text-align:center;
+color:white;
+background:linear-gradient(135deg,#042d20,#087443);
+box-shadow:0 15px 35px #063d2b25;
 }
-.contact h2{
-  margin:0 0 8px;
-  font-size:27px;
-}
+.contact h2{margin:0 0 8px;font-size:27px}
 .contact .name{
-  font-size:25px;
-  font-weight:900;
-  color:var(--lime);
-  margin:12px 0 2px;
+font-size:25px;font-weight:900;
+color:var(--lime);margin:12px 0 2px;
 }
-.contact p{
-  margin:4px 0;
-  color:#e1f8e8;
-}
+.contact p{margin:4px 0;color:#e1f8e8}
 .contact .wa{
-  display:inline-block;
-  margin-top:17px;
-  background:var(--lime);
-  color:#123820;
-  padding:13px 22px;
-  border-radius:999px;
-  text-decoration:none;
-  font-weight:900;
+display:inline-block;margin-top:17px;
+background:var(--lime);color:#123820;
+padding:13px 22px;border-radius:999px;
+text-decoration:none;font-weight:900;
 }
 footer{
-  background:#03281c;
-  color:#cce9d5;
-  text-align:center;
-  padding:22px 15px;
-  font-size:13px;
+background:#03281c;color:#cce9d5;
+text-align:center;padding:22px 15px;
+font-size:13px;
 }
-footer a{
-  color:var(--lime);
-  text-decoration:none;
-}
+footer a{color:var(--lime);text-decoration:none}
 .float-wa{
-  position:fixed;
-  right:18px;
-  bottom:18px;
-  z-index:20;
-  background:#20c767;
-  color:white;
-  text-decoration:none;
-  border-radius:999px;
-  padding:13px 17px;
-  font-weight:900;
-  box-shadow:0 8px 25px #001e1460;
-  display:flex;
-  align-items:center;
-  gap:8px;
+position:fixed;right:18px;bottom:18px;
+z-index:20;background:#20c767;color:white;
+text-decoration:none;border-radius:999px;
+padding:13px 17px;font-weight:900;
+box-shadow:0 8px 25px #001e1460;
 }
 .empty{
-  display:none;
-  background:white;
-  border:1px dashed #9ccbaa;
-  padding:20px;
-  border-radius:14px;
-  color:#55705e;
-  text-align:center;
-  grid-column:1/-1;
+display:none;background:white;
+border:1px dashed #9ccbaa;
+padding:20px;border-radius:14px;
+color:#55705e;text-align:center;
 }
 @media(max-width:800px){
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:540px){
-  header{padding:23px 14px 45px}
-  .logo-wrap{
-    width:94px;
-    height:94px;
-    border-radius:22px;
-  }
-  .tagline{font-size:14px}
-  .nav-inner{gap:2px}
-  .nav-inner a{
-    font-size:12px;
-    padding:7px 9px;
-  }
-  main{padding:22px 12px 55px}
-  .grid{grid-template-columns:1fr}
-  .job-card{min-height:unset}
-  .search-panel button{
-    width:100%;
-    padding:13px;
-  }
-  .welcome{padding:19px}
-  .contact{padding:26px 16px}
-  .float-wa{
-    right:12px;
-    bottom:12px;
-    padding:12px 15px;
-  }
+header{padding:23px 14px 45px}
+.logo-wrap{width:94px;height:94px;border-radius:22px}
+.tagline{font-size:14px}
+.nav-inner{gap:2px}
+.nav-inner a{font-size:12px;padding:7px 9px}
+main{padding:22px 12px 55px}
+.grid{grid-template-columns:1fr}
+.job-card{min-height:unset}
+.search-panel button{width:100%;padding:13px}
+.welcome{padding:19px}
+.contact{padding:26px 16px}
+.float-wa{right:12px;bottom:12px}
 }
 </style>
 </head>
 
 <body>
+
 <div class="topbar">
-  Pakistan • Gulf Countries • Europe • Worldwide Opportunities
+Pakistan • Gulf Countries • Europe • Worldwide Opportunities
 </div>
 
 <header id="home">
-  <div class="head-inner">
-    <div class="logo-wrap">
-      <img src="1796900099850.jpg"
-           alt="My Global Jobs logo"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-      <span class="logo-fallback">MGJ</span>
-    </div>
+<div class="head-inner">
 
-    <h1>MY GLOBAL JOBS</h1>
-    <p class="tagline">
-      Your gateway to genuine job opportunities in Pakistan, the Gulf and around the world.
-    </p>
+<div class="logo-wrap">
+<img src="1796900099850.jpg"
+alt="My Global Jobs Logo"
+onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<span class="logo-fallback">MGJ</span>
+</div>
 
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#jobs">Explore Job Portals</a>
-      <a class="btn btn-outline" href="#contact">Contact Management</a>
-    </div>
-  </div>
+<h1>MY GLOBAL JOBS</h1>
+
+<p class="tagline">
+Your Gateway to Job Opportunities in Pakistan, Gulf and Around the World.
+</p>
+
+<div class="hero-actions">
+<a class="btn btn-primary" href="#jobs">Explore Jobs</a>
+<a class="btn btn-outline" href="#contact">Contact Management</a>
+</div>
+
+</div>
 </header>
 
 <nav aria-label="Main navigation">
-  <div class="nav-inner">
-    <a href="#home">Home</a>
-    <a href="#jobs">All Job Portals</a>
-    <a href="#pakistan">Pakistan</a>
-    <a href="#gulf">Gulf</a>
-    <a href="#world">Worldwide</a>
-    <a href="#contact">Contact</a>
-  </div>
+<div class="nav-inner">
+<a href="#home">Home</a>
+<a href="#jobs">Search Jobs</a>
+<a href="#pakistan">Pakistan</a>
+<a href="#international">International</a>
+<a href="#contact">Contact</a>
+</div>
 </nav>
 
 <main>
-  <section class="welcome">
-    <h2>Find Your Next Opportunity</h2>
-    <p>
-      Explore trusted job websites and official career pages. Select a region,
-      search the listings below, and apply directly through the employer or official portal.
-    </p>
-  </section>
 
-  <section id="jobs">
-    <div class="section-head">
-      <div>
-        <h2>Search Job Portals</h2>
-        <p>Search by country, sector or portal name.</p>
-      </div>
-    </div>
+<section class="welcome">
+<h2>Find Your Next Opportunity</h2>
+<p>
+Welcome to My Global Jobs. Explore Pakistan, Saudi Arabia,
+Qatar, UAE and worldwide career opportunities.
+Search jobs and visit the application websites directly.
+</p>
+</section>
 
-    <div class="search-panel">
-      <input id="jobSearch" type="search"
-        placeholder="Search e.g. government, nursing, IT, Saudi..."
-        aria-label="Search job portals">
+<section id="jobs">
+<div class="section-head">
+<div>
+<h2>Search Jobs</h2>
+<p>Search by job title, country, department or profession.</p>
+</div>
+</div>
 
-      <select id="regionFilter" aria-label="Filter by region">
-        <option value="all">All regions</option>
-        <option value="pakistan">Pakistan</option>
-        <option value="gulf">Gulf</option>
-        <option value="world">Worldwide</option>
-      </select>
+<div class="search-panel">
+<input id="jobSearch" type="search"
+placeholder="Search Accountant, Engineer, Qatar, Forest..."
+aria-label="Search jobs">
 
-      <button type="button" id="searchBtn">Search</button>
-    </div>
-  </section>
+<select id="regionFilter" aria-label="Filter jobs">
+<option value="all">All Countries</option>
+<option value="pakistan">Pakistan</option>
+<option value="international">International</option>
+</select>
 
-  <section id="pakistan">
-    <div class="section-head">
-      <div>
-        <h2>🇵🇰 Pakistan Jobs</h2>
-        <p>Government, private and specialist opportunities.</p>
-      </div>
-    </div>
+<button type="button" id="searchBtn">Search</button>
+</div>
+</section>
 
-    <div class="grid">
-      <article class="job-card" data-region="pakistan" data-keywords="government national jobs portal njp federal">
-        <div class="card-top"><div class="card-icon">🏛️</div><h3>National Jobs Portal</h3></div>
-        <p>Federal government vacancies and official applications.</p>
-        <a class="apply" href="https://njp.gov.pk/" target="_blank" rel="noopener noreferrer">Visit Official Portal ↗</a>
-      </article>
+<!-- PAKISTAN JOBS -->
+<section id="pakistan">
 
-      <article class="job-card" data-region="pakistan" data-keywords="fpsc federal public service commission jobs">
-        <div class="card-top"><div class="card-icon">📋</div><h3>FPSC</h3></div>
-        <p>Federal Public Service Commission jobs and recruitment.</p>
-        <a class="apply" href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener noreferrer">Visit Official Portal ↗</a>
-      </article>
+<div class="section-head">
+<div>
+<h2>🇵🇰 Latest Pakistan Jobs</h2>
+<p>Government and departmental vacancies.</p>
+</div>
+</div>
 
-      <article class="job-card" data-region="pakistan" data-keywords="kppsc khyber pakhtunkhwa public service commission">
-        <div class="card-top"><div class="card-icon">📑</div><h3>KPPSC</h3></div>
-        <p>Khyber Pakhtunkhwa Public Service Commission.</p>
-        <a class="apply" href="https://www.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">Visit Official Portal ↗</a>
-      </article>
+<div class="grid">
 
-      <article class="job-card" data-region="pakistan" data-keywords="ppsc punjab public service commission">
-        <div class="card-top"><div class="card-icon">🏢</div><h3>PPSC</h3></div>
-        <p>Punjab Public Service Commission vacancies.</p>
-        <a class="apply" href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener noreferrer">Visit Official Portal ↗</a>
-      </article>
+<article class="job-card" data-region="pakistan"
+data-keywords="accountant sub accountant finance commerce business administration mba kpk">
+<div class="card-top">
+<div class="card-icon">💼</div>
+<h3>Sub Accountant – 49 Posts</h3>
+</div>
+<p>KP Finance Department • BPS-16 • Commerce / Business Administration / MBA. Listed last date: 17 December 2026.</p>
+<a class="apply" href="https://apply.kppsc.gov.pk/"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-      <article class="job-card" data-region="pakistan" data-keywords="etea testing education jobs kpk">
-        <div class="card-top"><div class="card-icon">🎓</div><h3>ETEA</h3></div>
-        <p>Testing, recruitment and education-related opportunities in KP.</p>
-        <a class="apply" href="https://etea.edu.pk/" target="_blank" rel="noopener noreferrer">Visit Official Portal ↗</a>
-      </article>
+<article class="job-card" data-region="pakistan"
+data-keywords="forest forestry sub divisional forest officer kpk">
+<div class="card-top">
+<div class="card-icon">🌲</div>
+<h3>Sub Divisional Forest Officer</h3>
+</div>
+<p>KP Forest Department • 21 Posts • BPS-17 • Relevant Forestry degree. Listed last date: 17 December 2026.</p>
+<a class="apply" href="https://apply.kppsc.gov.pk/"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-      <article class="job-card" data-region="pakistan" data-keywords="oec overseas employment corporation abroad gulf">
-        <div class="card-top"><div class="card-icon">✈️</div><h3>Overseas Employment Corporation</h3></div>
-        <p>Overseas recruitment through Pakistan's official OEC channel.</p>
-        <a class="apply" href="https://oec.gov.pk/" target="_blank" rel="noopener noreferrer">Visit Official Portal ↗</a>
-      </article>
-    </div>
-  </section>
+<article class="job-card" data-region="pakistan"
+data-keywords="wildlife zoology forest officer kpk">
+<div class="card-top">
+<div class="card-icon">🐾</div>
+<h3>Sub Divisional Wildlife Officer</h3>
+</div>
+<p>KP Wildlife Department • 17 Posts • BPS-17 • Relevant Wildlife / Forestry / Zoology qualifications. Listed last date: 17 December 2026.</p>
+<a class="apply" href="https://apply.kppsc.gov.pk/"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-  <section id="gulf">
-    <div class="section-head">
-      <div>
-        <h2>🌴 Gulf Jobs</h2>
-        <p>Saudi Arabia, UAE, Qatar and other Gulf destinations.</p>
-      </div>
-    </div>
+<article class="job-card" data-region="pakistan"
+data-keywords="gis specialist computer science kpk government">
+<div class="card-top">
+<div class="card-icon">🗺️</div>
+<h3>GIS Specialist</h3>
+</div>
+<p>KP Government • 1 Post • BPS-17 • GIS or eligible Computer Science qualification. Listed last date: 17 December 2026.</p>
+<a class="apply" href="https://apply.kppsc.gov.pk/"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-    <div class="grid">
-      <article class="job-card" data-region="gulf" data-keywords="saudi arabia careers jobs">
-        <div class="card-top"><div class="card-icon">🇸🇦</div><h3>Saudi Arabia Careers</h3></div>
-        <p>Explore career opportunities with employers in Saudi Arabia.</p>
-        <a class="apply" href="https://www.bayt.com/en/saudi-arabia/jobs/" target="_blank" rel="noopener noreferrer">Find Saudi Jobs ↗</a>
-      </article>
+<article class="job-card" data-region="pakistan"
+data-keywords="assistant director forestry sociology management kpk">
+<div class="card-top">
+<div class="card-icon">📋</div>
+<h3>Assistant Director – Forestry Department</h3>
+</div>
+<p>KP Government • 3 Posts • BPS-17 • Master's in listed relevant subjects. Listed last date: 17 December 2026.</p>
+<a class="apply" href="https://apply.kppsc.gov.pk/"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-      <article class="job-card" data-region="gulf" data-keywords="uae united arab emirates jobs dubai abu dhabi">
-        <div class="card-top"><div class="card-icon">🇦🇪</div><h3>UAE Jobs</h3></div>
-        <p>Search opportunities across Dubai, Abu Dhabi and the UAE.</p>
-        <a class="apply" href="https://www.bayt.com/en/uae/jobs/" target="_blank" rel="noopener noreferrer">Find UAE Jobs ↗</a>
-      </article>
+</div>
+</section>
 
-      <article class="job-card" data-region="gulf" data-keywords="qatar doha jobs careers">
-        <div class="card-top"><div class="card-icon">🇶🇦</div><h3>Qatar Jobs</h3></div>
-        <p>Browse job listings in Qatar and Doha.</p>
-        <a class="apply" href="https://www.bayt.com/en/qatar/jobs/" target="_blank" rel="noopener noreferrer">Find Qatar Jobs ↗</a>
-      </article>
+<!-- INTERNATIONAL JOBS -->
+<section id="international">
 
-      <article class="job-card" data-region="gulf" data-keywords="gulftalent professional jobs gulf">
-        <div class="card-top"><div class="card-icon">💼</div><h3>GulfTalent</h3></div>
-        <p>Professional and experienced roles across the Gulf region.</p>
-        <a class="apply" href="https://www.gulftalent.com/" target="_blank" rel="noopener noreferrer">Visit GulfTalent ↗</a>
-      </article>
+<div class="section-head">
+<div>
+<h2>🌍 Latest International & Gulf Jobs</h2>
+<p>Qatar, Saudi Arabia and international opportunities.</p>
+</div>
+</div>
 
-      <article class="job-card" data-region="gulf" data-keywords="naukrigulf jobs gulf recruitment">
-        <div class="card-top"><div class="card-icon">🔎</div><h3>NaukriGulf</h3></div>
-        <p>Search Gulf vacancies by role, location and experience.</p>
-        <a class="apply" href="https://www.naukrigulf.com/" target="_blank" rel="noopener noreferrer">Visit NaukriGulf ↗</a>
-      </article>
+<div class="grid">
 
-      <article class="job-card" data-region="gulf" data-keywords="qatar airways emirates etihad airline careers official">
-        <div class="card-top"><div class="card-icon">🛫</div><h3>Airline Careers</h3></div>
-        <p>Apply through official airline career websites.</p>
-        <a class="apply" href="https://careers.qatarairways.com/" target="_blank" rel="noopener noreferrer">Qatar Airways Careers ↗</a>
-      </article>
-    </div>
-  </section>
+<article class="job-card" data-region="international"
+data-keywords="qatar doha airfield ground lighting manager engineering electrical airport">
+<div class="card-top">
+<div class="card-icon">🇶🇦</div>
+<h3>Airfield Ground Lighting Manager</h3>
+</div>
+<p>Qatar Airways • Doha, Qatar • Engineering degree and 6+ years' relevant experience. Listed closing date: 23 December 2026.</p>
+<a class="apply"
+href="https://aa115.taleo.net/careersection/QA_External_CS/jobapply.ftl?lang=en&job=233582"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-  <section id="world">
-    <div class="section-head">
-      <div>
-        <h2>🌍 Worldwide Jobs</h2>
-        <p>International opportunities and official country portals.</p>
-      </div>
-    </div>
+<article class="job-card" data-region="international"
+data-keywords="qatar doha contracts manager legal commercial management">
+<div class="card-top">
+<div class="card-icon">🇶🇦</div>
+<h3>Contracts Manager – Legal & Commercial</h3>
+</div>
+<p>Qatar Airways • Doha, Qatar • Management / Legal / Commercial. Listed closing date: 16 December 2026.</p>
+<a class="apply"
+href="https://careers.qatarairways.com/global/JobDetail/Contracts-Manager-Legal-and-Commercial/69764"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-    <div class="grid">
-      <article class="job-card" data-region="world" data-keywords="eures europe jobs european union">
-        <div class="card-top"><div class="card-icon">🇪🇺</div><h3>EURES Europe</h3></div>
-        <p>European job mobility information and vacancies.</p>
-        <a class="apply" href="https://eures.europa.eu/" target="_blank" rel="noopener noreferrer">Visit EURES ↗</a>
-      </article>
+<article class="job-card" data-region="international"
+data-keywords="qatar energy lng process safety risk engineer specialist">
+<div class="card-top">
+<div class="card-icon">⚙️</div>
+<h3>Process Safety & Risk Engineer Specialist</h3>
+</div>
+<p>QatarEnergy LNG • Doha, Qatar • Engineering and process safety.</p>
+<a class="apply"
+href="https://careers.qatarenergylng.qa/job/Doha-Process-Safety-%26amp%3B-Risk-Eng_-Specialist/1463790233/"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-      <article class="job-card" data-region="world" data-keywords="uk find a job government jobs">
-        <div class="card-top"><div class="card-icon">🇬🇧</div><h3>UK Find a Job</h3></div>
-        <p>Search vacancies on the UK government's job service.</p>
-        <a class="apply" href="https://www.gov.uk/find-a-job" target="_blank" rel="noopener noreferrer">Find UK Jobs ↗</a>
-      </article>
+<article class="job-card" data-region="international"
+data-keywords="saudi arabia jubail kbr qaqc electrical engineer">
+<div class="card-top">
+<div class="card-icon">🇸🇦</div>
+<h3>QA/QC Electrical Engineer</h3>
+</div>
+<p>KBR • Jubail, Saudi Arabia • Electrical engineering / Quality Control. Check current vacancy details.</p>
+<a class="apply"
+href="https://jobs.kbr.com/location-middle-east.html"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-      <article class="job-card" data-region="world" data-keywords="united nations careers international jobs">
-        <div class="card-top"><div class="card-icon">🌐</div><h3>UN Careers</h3></div>
-        <p>International roles with the United Nations system.</p>
-        <a class="apply" href="https://careers.un.org/" target="_blank" rel="noopener noreferrer">Visit UN Careers ↗</a>
-      </article>
+<article class="job-card" data-region="international"
+data-keywords="qatar doha kbr electrical supervisor">
+<div class="card-top">
+<div class="card-icon">🇶🇦</div>
+<h3>Electrical Supervisor</h3>
+</div>
+<p>KBR • Doha, Qatar • Electrical supervision. Check current vacancy details.</p>
+<a class="apply"
+href="https://jobs.kbr.com/location-middle-east.html"
+target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
+</article>
 
-      <article class="job-card" data-region="world" data-keywords="linkedin jobs international worldwide">
-        <div class="card-top"><div class="card-icon">🔗</div><h3>LinkedIn Jobs</h3></div>
-        <p>Search international roles and employer career pages.</p>
-        <a class="apply" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">Search LinkedIn ↗</a>
-      </article>
+</div>
+</section>
 
-      <article class="job-card" data-region="world" data-keywords="indeed worldwide jobs careers">
-        <div class="card-top"><div class="card-icon">🌎</div><h3>Indeed</h3></div>
-        <p>Search jobs by country, employer and job title.</p>
-        <a class="apply" href="https://www.indeed.com/" target="_blank" rel="noopener noreferrer">Visit Indeed ↗</a>
-      </article>
+<div class="notice">
+<strong>Job Information:</strong>
+My Global Jobs provides job information and external application links.
+Vacancy availability, eligibility and closing dates are subject to the
+employer's official website.
+</div>
 
-      <article class="job-card" data-region="world" data-keywords="who world health organization careers health jobs">
-        <div class="card-top"><div class="card-icon">🩺</div><h3>WHO Careers</h3></div>
-        <p>Health and public-service opportunities with WHO.</p>
-        <a class="apply" href="https://www.who.int/careers" target="_blank" rel="noopener noreferrer">Visit WHO Careers ↗</a>
-      </article>
-    </div>
-  </section>
+<section class="contact" id="contact">
+<h2>Contact & Management</h2>
 
-  <div class="notice">
-    <strong>Important safety notice:</strong>
-    My Global Jobs shares links to external job portals. Always verify each vacancy,
-    employer, eligibility criteria and application deadline on the official website.
-    Never pay an unverified person for a job offer. We do not guarantee employment or selection.
-  </div>
+<div class="name">Shehzad Khan</div>
 
-  <section class="contact" id="contact">
-    <h2>Contact &amp; Management</h2>
-    <div class="name">Shehzad Khan</div>
-    <p><strong>Founder &amp; Owner – My Global Jobs</strong></p>
-    <p>Management Officer</p>
-    <p style="margin-top:12px"><strong>WhatsApp: 0312 9438890</strong></p>
-    <a class="wa" href="https://wa.me/923129438890" target="_blank" rel="noopener noreferrer">
-      🟢 Chat on WhatsApp
-    </a>
-  </section>
+<p><strong>Founder & Owner – My Global Jobs</strong></p>
+<p>Management Officer</p>
+<p style="margin-top:12px">
+<strong>WhatsApp: 0312 9438890</strong>
+</p>
+
+<a class="wa"
+href="https://wa.me/923129438890"
+target="_blank" rel="noopener noreferrer">
+🟢 Chat on WhatsApp
+</a>
+</section>
+
 </main>
 
 <footer>
-  <div>© <span id="year"></span> My Global Jobs. All rights reserved.</div>
-  <div>Sharing job information responsibly • <a href="#contact">Contact Management</a></div>
+<div>© <span id="year"></span> My Global Jobs. All Rights Reserved.</div>
+<div>Pakistan • Gulf • Worldwide Jobs</div>
+<div><a href="#contact">Contact Management</a></div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/923129438890"
-   target="_blank" rel="noopener noreferrer"
-   aria-label="Contact My Global Jobs on WhatsApp">
-  🟢 WhatsApp
+<a class="float-wa"
+href="https://wa.me/923129438890"
+target="_blank" rel="noopener noreferrer"
+aria-label="Contact My Global Jobs on WhatsApp">
+🟢 WhatsApp
 </a>
 
 <script>
-const searchInput = document.getElementById('jobSearch');
-const regionFilter = document.getElementById('regionFilter');
-const cards = [...document.querySelectorAll('.job-card')];
-const searchBtn = document.getElementById('searchBtn');
+const searchInput = document.getElementById("jobSearch");
+const regionFilter = document.getElementById("regionFilter");
+const searchBtn = document.getElementById("searchBtn");
+const cards = [...document.querySelectorAll(".job-card")];
 
 function filterCards() {
   const term = searchInput.value.trim().toLowerCase();
@@ -660,159 +508,47 @@ function filterCards() {
   let shown = 0;
 
   cards.forEach(card => {
-    const matchesText =
-      (card.innerText + ' ' + card.dataset.keywords).toLowerCase().includes(term);
+    const text = (
+      card.innerText + " " + card.dataset.keywords
+    ).toLowerCase();
 
+    const matchesText = text.includes(term);
     const matchesRegion =
-      region === 'all' || card.dataset.region === region;
+      region === "all" || card.dataset.region === region;
 
     const visible = matchesText && matchesRegion;
-    card.style.display = visible ? 'flex' : 'none';
+    card.style.display = visible ? "flex" : "none";
 
     if (visible) shown++;
   });
 
-  document.querySelectorAll('.empty').forEach(el => el.remove());
+  document.querySelectorAll(".empty").forEach(el => el.remove());
 
   if (shown === 0) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.style.display = "block";
+    empty.textContent = "No matching jobs found. Try another search.";
+
     const target =
-      region === 'pakistan' ? '#pakistan' :
-      region === 'gulf' ? '#gulf' :
-      region === 'world' ? '#world' : '#jobs';
+      region === "pakistan" ? "#pakistan .grid" :
+      region === "international" ? "#international .grid" :
+      "#jobs";
 
-    const section = document.querySelector(target);
-    const empty = document.createElement('div');
-    empty.className = 'empty';
-    empty.style.display = 'block';
-    empty.textContent = 'No matching portal found. Try another search.';
-
-    section.querySelector('.grid')?.appendChild(empty);
+    document.querySelector(target).appendChild(empty);
   }
 }
 
-searchBtn.addEventListener('click', filterCards);
-searchInput.addEventListener('input', filterCards);
-regionFilter.addEventListener('change', filterCards);
+searchBtn.addEventListener("click", filterCards);
+searchInput.addEventListener("input", filterCards);
+regionFilter.addEventListener("change", filterCards);
 
-searchInput.addEventListener('keydown', event => {
-  if (event.key === 'Enter') filterCards();
+searchInput.addEventListener("keydown", event => {
+  if (event.key === "Enter") filterCards();
 });
 
-document.getElementById('year').textContent = new Date().getFullYear();
-
-
-<script>
-/* MY GLOBAL JOBS - UPDATE EXISTING BOXES ONLY
-   Keeps the original card design and layout.
-*/
-(function () {
-  const pakistanJobs = [
-    {
-      icon: "💼",
-      title: "Sub Accountant – 49 Posts",
-      detail: "KP Finance Department • BPS-16 • Commerce / Business Administration / MBA. Last date: 17 Dec 2026.",
-      url: "https://apply.kppsc.gov.pk/",
-      keywords: "pakistan kpk finance accountant accounts commerce mba government"
-    },
-    {
-      icon: "🌲",
-      title: "Sub Divisional Forest Officer",
-      detail: "KP Forest Department • 21 Posts • BPS-17 • Forestry degree. Last date: 17 Dec 2026.",
-      url: "https://apply.kppsc.gov.pk/",
-      keywords: "pakistan kpk forest forestry officer government"
-    },
-    {
-      icon: "🐾",
-      title: "Sub Divisional Wildlife Officer",
-      detail: "KP Wildlife Department • 17 Posts • BPS-17 • Relevant Wildlife / Forestry / Zoology qualifications. Last date: 17 Dec 2026.",
-      url: "https://apply.kppsc.gov.pk/",
-      keywords: "pakistan kpk wildlife zoology forestry officer"
-    },
-    {
-      icon: "🗺️",
-      title: "GIS Specialist",
-      detail: "KP Government • 1 Post • BPS-17 • GIS or eligible Computer Science qualification. Last date: 17 Dec 2026.",
-      url: "https://apply.kppsc.gov.pk/",
-      keywords: "pakistan kpk gis computer science specialist government"
-    },
-    {
-      icon: "📋",
-      title: "Assistant Director – Forestry Department",
-      detail: "KP Government • 3 Posts • BPS-17 • Master's in listed relevant subjects. Last date: 17 Dec 2026.",
-      url: "https://apply.kppsc.gov.pk/",
-      keywords: "pakistan kpk assistant director forestry sociology management government"
-    }
-  ];
-
-  const internationalJobs = [
-    {
-      icon: "🇶🇦",
-      title: "Airfield Ground Lighting Manager",
-      detail: "Qatar Airways • Doha, Qatar • Engineering degree and 6+ years' relevant experience. Last date: 23 Dec 2026.",
-      url: "https://aa115.taleo.net/careersection/QA_External_CS/jobapply.ftl?lang=en&job=233582",
-      keywords: "qatar doha airline manager engineering electrical electronics airport"
-    },
-    {
-      icon: "🇶🇦",
-      title: "Contracts Manager – Legal & Commercial",
-      detail: "Qatar Airways • Doha, Qatar • Management / Legal / Commercial. Listed closing date: 16 Dec 2026.",
-      url: "https://careers.qatarairways.com/global/JobDetail/Contracts-Manager-Legal-and-Commercial/69764",
-      keywords: "qatar doha contracts manager legal commercial management"
-    },
-    {
-      icon: "🇶🇦",
-      title: "Process Safety & Risk Engineer Specialist",
-      detail: "QatarEnergy LNG • Doha, Qatar • Engineering and process safety.",
-      url: "https://careers.qatarenergylng.qa/job/Doha-Process-Safety-%26amp%3B-Risk-Eng_-Specialist/1463790233/",
-      keywords: "qatar energy lng process safety risk engineer specialist"
-    },
-    {
-      icon: "🇸🇦",
-      title: "QA/QC Electrical Engineer",
-      detail: "KBR • Jubail, Saudi Arabia • Electrical engineering / quality control. Check live vacancy details.",
-      url: "https://jobs.kbr.com/location-middle-east.html",
-      keywords: "saudi arabia jubail kbr qaqc electrical engineer"
-    },
-    {
-      icon: "🇶🇦",
-      title: "Electrical Supervisor",
-      detail: "KBR • Doha, Qatar • Electrical supervision. Check live vacancy details.",
-      url: "https://jobs.kbr.com/location-middle-east.html",
-      keywords: "qatar doha kbr electrical supervisor"
-    }
-  ];
-
-  function updateCards(sectionSelector, jobs, region) {
-    const cards = document.querySelectorAll(
-      sectionSelector + " .job-card"
-    );
-
-    jobs.forEach((job, index) => {
-      const card = cards[index];
-      if (!card) return;
-
-      card.dataset.region = region;
-      card.dataset.keywords = job.keywords;
-
-      card.innerHTML = `
-        <div class="card-top">
-          <div class="card-icon">${job.icon}</div>
-          <h3>${job.title}</h3>
-        </div>
-        <p>${job.detail}</p>
-        <a class="apply"
-           href="${job.url}"
-           target="_blank"
-           rel="noopener noreferrer">
-           View Job & Apply ↗
-        </a>
-      `;
-    });
-  }
-
-  updateCards("#pakistan", pakistanJobs, "pakistan");
-  updateCards("#gulf", internationalJobs, "gulf");
-})();
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 </script>
 
 </body>
