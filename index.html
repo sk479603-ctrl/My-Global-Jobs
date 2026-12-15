@@ -1,555 +1,321 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#063d2b">
-<meta name="description" content="My Global Jobs - Pakistan, Gulf and worldwide job opportunities. Find jobs and apply online.">
-<meta name="robots" content="index,follow">
-<meta name="google-site-verification" content="VTmoZO4m5GPwqqd8H3XwzwvCdYH9y6BAl9pK56bgu2A">
-<link rel="canonical" href="https://sk479603-ctrl.github.io/My-Global-Jobs/">
-<meta property="og:title" content="My Global Jobs | Pakistan, Gulf & Worldwide Careers">
-<meta property="og:description" content="Explore Pakistan, Gulf and worldwide job opportunities. Follow My Global Jobs for updates.">
-<meta property="og:url" content="https://sk479603-ctrl.github.io/My-Global-Jobs/">
-<meta property="og:type" content="website">
-<title>My Global Jobs | Pakistan, Gulf & Worldwide Careers</title>
-
-<style>
-:root{
---deep:#063d2b;
---green:#087443;
---lime:#b7ef75;
---mint:#eafff0;
---ink:#18352a;
---muted:#61766b;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-margin:0;
-font-family:Arial,Helvetica,sans-serif;
-color:var(--ink);
-background:#f3fbf5;
-line-height:1.6;
-}
-a{color:inherit}
-.topbar{
-background:#042d20;
-color:#dff9e7;
-text-align:center;
-padding:8px;
-font-size:13px;
-}
-.topbar a{
-color:var(--lime);
-font-weight:bold;
-text-decoration:none;
-margin-left:8px;
-}
-header{
-color:white;
-background:
-radial-gradient(circle at 85% 20%,#b7ef7540,transparent 28%),
-linear-gradient(135deg,#042d20,#075b39 60%,#0b8a50);
-padding:28px 16px 55px;
-text-align:center;
-}
-.head-inner{max-width:1120px;margin:auto}
-.logo-wrap{
-width:112px;height:112px;
-margin:0 auto 13px;
-border-radius:27px;
-background:white;
-display:grid;
-place-items:center;
-overflow:hidden;
-box-shadow:0 12px 32px #001d1466;
-}
-.logo-wrap img{width:100%;height:100%;object-fit:contain}
-.logo-fallback{
-display:none;color:var(--green);
-font-size:28px;font-weight:900;
-}
-h1{
-font-size:clamp(30px,6vw,52px);
-line-height:1.1;margin:8px 0;
-letter-spacing:-1.5px;
-}
-.tagline{max-width:700px;margin:12px auto 22px;color:#e3f9e9}
-.hero-actions{
-display:flex;justify-content:center;
-gap:12px;flex-wrap:wrap;
-}
-.btn{
-display:inline-block;text-decoration:none;
-font-weight:800;border-radius:999px;
-padding:12px 22px;
-}
-.btn-primary{background:var(--lime);color:#123820}
-.btn-outline{border:1px solid #c8f5d6;color:white}
-.btn-facebook{background:#1877f2;color:white}
-nav{
-position:sticky;top:0;z-index:10;
-background:white;
-box-shadow:0 5px 18px #063d2b12;
-}
-.nav-inner{
-max-width:1120px;margin:auto;
-display:flex;justify-content:center;
-gap:8px;flex-wrap:wrap;padding:10px;
-}
-nav a{
-text-decoration:none;color:#174c35;
-font-size:14px;font-weight:800;
-padding:8px 13px;border-radius:999px;
-}
-nav a:hover{background:var(--mint)}
-main{max-width:1120px;margin:auto;padding:30px 16px 70px}
-.welcome{
-background:linear-gradient(110deg,#fff,#e9faed);
-border:1px solid #d6efdc;
-border-radius:22px;padding:24px;
-margin-bottom:30px;
-box-shadow:0 12px 30px #0b63300b;
-}
-.welcome h2{margin:0 0 7px;color:#075b39}
-.welcome p{margin:0;color:#506b5b}
-.section-head{
-display:flex;align-items:end;
-justify-content:space-between;
-gap:15px;flex-wrap:wrap;
-margin:34px 0 16px;
-}
-.section-head h2{margin:0;color:#075b39;font-size:25px}
-.section-head p{margin:0;color:var(--muted);font-size:14px}
-.search-panel{
-background:white;border:1px solid #dcefe1;
-border-radius:18px;padding:16px;
-display:flex;gap:10px;flex-wrap:wrap;
-box-shadow:0 8px 24px #0b633008;
-}
-.search-panel input,.search-panel select{
-flex:1;min-width:180px;
-border:1px solid #cfe3d4;
-border-radius:12px;padding:13px;
-font-size:15px;background:#fbfffc;
-}
-.search-panel button{
-border:0;border-radius:12px;
-background:#087443;color:white;
-font-weight:800;padding:0 23px;
-cursor:pointer;
-}
-.grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:16px;
-}
-.job-card{
-background:white;border:1px solid #dcefe1;
-border-radius:18px;padding:19px;
-box-shadow:0 8px 24px #0b633008;
-display:flex;flex-direction:column;
-min-height:220px;transition:.2s;
-}
-.job-card:hover{
-transform:translateY(-4px);
-box-shadow:0 14px 30px #0b633018;
-border-color:#a9dcb7;
-}
-.card-top{
-display:flex;align-items:center;
-gap:12px;margin-bottom:10px;
-}
-.card-icon{
-width:44px;height:44px;flex:0 0 44px;
-border-radius:14px;background:#e7f8eb;
-display:grid;place-items:center;font-size:22px;
-}
-.job-card h3{
-margin:0;color:#075b39;
-font-size:17px;line-height:1.3;
-}
-.job-card p{
-margin:0 0 15px;color:#62766a;
-font-size:14px;flex:1;
-}
-.apply{
-display:inline-flex;align-items:center;
-justify-content:center;text-decoration:none;
-background:#087443;color:white;
-padding:10px 14px;border-radius:10px;
-font-weight:800;font-size:14px;
-}
-.apply:hover{background:#045a35}
-.notice{
-margin-top:25px;background:#fff9e8;
-border:1px solid #f2dfaa;
-border-left:5px solid #e4b83d;
-padding:17px 19px;border-radius:14px;
-color:#665326;font-size:14px;
-}
-.contact{
-margin-top:42px;border-radius:24px;
-padding:30px 22px;text-align:center;
-color:white;
-background:linear-gradient(135deg,#042d20,#087443);
-box-shadow:0 15px 35px #063d2b25;
-}
-.contact h2{margin:0 0 8px;font-size:27px}
-.contact .name{
-font-size:25px;font-weight:900;
-color:var(--lime);margin:12px 0 2px;
-}
-.contact p{margin:4px 0;color:#e1f8e8}
-.contact .wa{
-display:inline-block;margin-top:17px;
-background:var(--lime);color:#123820;
-padding:13px 22px;border-radius:999px;
-text-decoration:none;font-weight:900;
-}
-.contact .facebook{
-display:inline-block;margin:17px 0 0 8px;
-background:#1877f2;color:white;
-padding:13px 22px;border-radius:999px;
-text-decoration:none;font-weight:900;
-}
-footer{
-background:#03281c;color:#cce9d5;
-text-align:center;padding:22px 15px;
-font-size:13px;
-}
-footer a{color:var(--lime);text-decoration:none}
-.footer-links{
-display:flex;justify-content:center;
-gap:18px;flex-wrap:wrap;margin-top:10px;
-}
-.float-wa{
-position:fixed;right:18px;bottom:18px;
-z-index:20;background:#20c767;color:white;
-text-decoration:none;border-radius:999px;
-padding:13px 17px;font-weight:900;
-box-shadow:0 8px 25px #001e1460;
-}
-.empty{
-display:none;background:white;
-border:1px dashed #9ccbaa;
-padding:20px;border-radius:14px;
-color:#55705e;text-align:center;
-}
-@media(max-width:800px){
-.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:540px){
-header{padding:23px 14px 45px}
-.logo-wrap{width:94px;height:94px;border-radius:22px}
-.tagline{font-size:14px}
-.nav-inner{gap:2px}
-.nav-inner a{font-size:12px;padding:7px 9px}
-main{padding:22px 12px 55px}
-.grid{grid-template-columns:1fr}
-.job-card{min-height:unset}
-.search-panel button{width:100%;padding:13px}
-.welcome{padding:19px}
-.contact{padding:26px 16px}
-.float-wa{right:12px;bottom:12px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#063d2b">
+  <meta name="description" content="My Global Jobs shares links to job opportunities and official application portals in Pakistan, the Gulf and worldwide.">
+  <meta name="robots" content="index,follow">
+  <meta name="google-site-verification" content="VTmoZO4m5GPwqqd8H3XwzwvCdYH9y6BAl9pK56bgu2A">
+  <meta property="og:title" content="My Global Jobs | Verified Job Opportunities">
+  <meta property="og:description" content="Explore Pakistan, Gulf and Europe job opportunities with links to employer and official application pages.">
+  <meta property="og:url" content="https://sk479603-ctrl.github.io/My-Global-Jobs/">
+  <link rel="canonical" href="https://sk479603-ctrl.github.io/My-Global-Jobs/">
+  <title>My Global Jobs | Pakistan, Gulf & Worldwide Careers</title>
+  <style>
+    :root{--deep:#063d2b;--green:#087443;--lime:#b7ef75;--mint:#eafff0;--gold:#f5d77b;--ink:#18352a;--muted:#61766b;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f3fbf5;line-height:1.6}
+    a{color:inherit}
+    .topbar{background:#042d20;color:#dff9e7;text-align:center;padding:8px 14px;font-size:13px;letter-spacing:.2px}
+    header{position:relative;overflow:hidden;color:white;background:radial-gradient(circle at 85% 20%,rgba(183,239,117,.23),transparent 28%),linear-gradient(135deg,#042d20 0%,#075b39 55%,#0b8a50 100%);padding:28px 18px 58px}
+    header:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-120px;bottom:-230px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+    .head-inner{max-width:1120px;margin:auto;position:relative;z-index:1;text-align:center}
+    .logo-wrap{width:112px;height:112px;margin:0 auto 13px;border-radius:27px;background:#fff;display:grid;place-items:center;box-shadow:0 12px 32px #001d1466;overflow:hidden}
+    .logo-wrap img{width:100%;height:100%;object-fit:contain}
+    .logo-fallback{display:none;color:var(--green);font-size:28px;font-weight:900;letter-spacing:-2px}
+    h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:8px 0;color:white;letter-spacing:-1.5px}
+    .tagline{max-width:700px;margin:12px auto 22px;color:#e3f9e9;font-size:16px}
+    .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:12px 22px;transition:.2s}
+    .btn-primary{background:var(--lime);color:#123820;box-shadow:0 6px 18px #001e1450}
+    .btn-outline{border:1px solid #c8f5d6;color:#fff;background:#ffffff12}
+    .btn:hover{transform:translateY(-2px)}
+    nav{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 5px 18px #063d2b12}
+    .nav-inner{max-width:1120px;margin:auto;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px 14px}
+    nav a{text-decoration:none;color:#174c35;font-size:14px;font-weight:800;padding:8px 13px;border-radius:999px}
+    nav a:hover{background:var(--mint);color:#087443}
+    main{max-width:1120px;margin:auto;padding:30px 16px 70px}
+    .welcome{background:linear-gradient(110deg,#fff,#e9faed);border:1px solid #d6efdc;border-radius:22px;padding:24px;margin-bottom:30px;box-shadow:0 12px 30px #0b63300b}
+    .welcome h2{margin:0 0 7px;color:#075b39;font-size:25px}
+    .welcome p{margin:0;color:#506b5b}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:34px 0 16px}
+    .section-head h2{margin:0;color:#075b39;font-size:25px}
+    .section-head p{margin:0;color:var(--muted);font-size:14px}
+    .search-panel{background:#fff;border:1px solid #dcefe1;border-radius:18px;padding:16px;display:flex;gap:10px;flex-wrap:wrap;box-shadow:0 8px 24px #0b633008}
+    .search-panel input,.search-panel select{flex:1;min-width:180px;border:1px solid #cfe3d4;border-radius:12px;padding:13px 14px;font-size:15px;outline:none;background:#fbfffc}
+    .search-panel input:focus,.search-panel select:focus{border-color:#0b8b50;box-shadow:0 0 0 3px #0b8b5018}
+    .search-panel button{border:0;border-radius:12px;background:#087443;color:white;font-weight:800;padding:0 23px;cursor:pointer}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .job-card{background:#fff;border:1px solid #dcefe1;border-radius:18px;padding:19px;box-shadow:0 8px 24px #0b633008;display:flex;flex-direction:column;min-height:205px;transition:.2s}
+    .job-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0b633018;border-color:#a9dcb7}
+    .card-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+    .card-icon{width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:#e7f8eb;display:grid;place-items:center;font-size:22px}
+    .job-card h3{margin:0;color:#075b39;font-size:17px;line-height:1.25}
+    .job-card p{margin:0 0 15px;color:#62766a;font-size:14px;flex:1}
+    .apply{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:#087443;color:#fff;padding:10px 14px;border-radius:10px;font-weight:800;font-size:14px}
+    .apply:hover{background:#045a35}
+    .notice{margin-top:25px;background:#fff9e8;border:1px solid #f2dfaa;border-left:5px solid #e4b83d;padding:17px 19px;border-radius:14px;color:#665326;font-size:14px}
+    .contact{margin-top:42px;border-radius:24px;padding:30px 22px;text-align:center;color:#fff;background:radial-gradient(circle at 90% 10%,#ffffff22,transparent 25%),linear-gradient(135deg,#042d20,#087443);box-shadow:0 15px 35px #063d2b25}
+    .contact h2{margin:0 0 8px;font-size:27px}
+    .contact .name{font-size:25px;font-weight:900;color:var(--lime);margin:12px 0 2px}
+    .contact p{margin:4px 0;color:#e1f8e8}
+    .contact .wa{display:inline-block;margin-top:17px;background:var(--lime);color:#123820;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:900}
+    footer{background:#03281c;color:#cce9d5;text-align:center;padding:22px 15px;font-size:13px}
+    footer a{color:var(--lime);text-decoration:none}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#20c767;color:white;text-decoration:none;border-radius:999px;padding:13px 17px;font-weight:900;box-shadow:0 8px 25px #001e1460;display:flex;align-items:center;gap:8px}
+    .empty{display:none;background:white;border:1px dashed #9ccbaa;padding:20px;border-radius:14px;color:#55705e;text-align:center;grid-column:1/-1}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:540px){header{padding:23px 14px 45px}.logo-wrap{width:94px;height:94px;border-radius:22px}.tagline{font-size:14px}.nav-inner{gap:2px}.nav-inner a{font-size:12px;padding:7px 9px}main{padding:22px 12px 55px}.grid{grid-template-columns:1fr}.job-card{min-height:unset}.search-panel button{width:100%;padding:13px}.welcome{padding:19px}.contact{padding:26px 16px}.float-wa{right:12px;bottom:12px;padding:12px 15px}}
+  </style>
 </head>
-
 <body>
+  <div class="topbar">Pakistan • Gulf Countries • Europe • Worldwide Opportunities</div>
+  <header id="home">
+    <div class="head-inner">
+      <div class="logo-wrap">
+        <img src="1796900099850.png" alt="My Global Jobs logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="logo-fallback">MGJ</span>
+      </div>
+      <h1>MY GLOBAL JOBS</h1>
+      <p class="tagline">Your gateway to job opportunities in Pakistan, the Gulf and around the world.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#jobs">Explore Job Portals</a>
+        <a class="btn btn-outline" href="#contact">Contact Management</a>
+        <a class="btn btn-outline" href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">Facebook Page ↗</a>
+      </div>
+    </div>
+  </header>
 
-<div class="topbar">
-Pakistan • Gulf Countries • Europe • Worldwide Opportunities
-<a href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">📘 Facebook Page</a>
-</div>
+  <nav aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home">Home</a><a href="#jobs">All Job Portals</a><a href="#pakistan">Pakistan</a><a href="#gulf">Gulf</a><a href="#world">Europe</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-<header id="home">
-<div class="head-inner">
+  <main>
+    <section class="welcome">
+      <h2>Find Your Next Opportunity</h2>
+      <p>Explore trusted job websites and official career pages. Select a region and search the listings below. Vacancy cards identify whether a link opens a specific notice or a general official careers portal.</p>
+    </section>
 
-<div class="logo-wrap">
-<img src="1796900099850.png"
-alt="My Global Jobs Logo"
-onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-<span class="logo-fallback">MGJ</span>
-</div>
+    <section id="jobs">
+      <div class="section-head"><div><h2>Search Job Portals</h2><p>Search by job title, country, sector or employer. The database can display up to 500 records when approved jobs are added in Supabase.</p></div></div>
+      <div class="search-panel">
+        <input id="jobSearch" type="search" placeholder="Search e.g. government, nursing, IT, Saudi..." aria-label="Search job portals">
+        <select id="regionFilter" aria-label="Filter by region">
+          <option value="all">All regions</option><option value="pakistan">Pakistan</option><option value="gulf">Gulf</option><option value="world">Europe &amp; Worldwide</option>
+        </select>
+        <button type="button" id="searchBtn">Search</button>
+      </div>
+      <p id="searchStatus" role="status" aria-live="polite" style="margin:9px 3px 0;color:#61766b;font-size:13px">Showing all available job listings.</p>
+    </section>
 
-<h1>MY GLOBAL JOBS</h1>
+    <section id="pakistan">
+      <div class="section-head"><div><h2>🇵🇰 Pakistan Jobs</h2><p>Government, education, health, IT, technical, administration and private-sector opportunities.</p></div></div>
+      <div class="grid">
+        <article class="job-card" data-region="pakistan" data-keywords="director general cloud ministry information technology telecom pakistan government IT technology islamabad"><div class="card-top"><div class="card-icon">☁️</div><h3>Director General – Cloud</h3></div><p>Ministry of IT &amp; Telecommunication • Islamabad • Official NJP listing shows closing date 20 December 2026. Check eligibility and details on the live government listing.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="manager communications ignite national technology fund pakistan"><div class="card-top"><div class="card-icon">📣</div><h3>Manager Communications</h3></div><p>Ignite – National Technology Fund • Pakistan • Official NJP listing shows closing date 20 December 2026. Confirm the complete criteria on the portal.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="sector specialist law ministry planning development pakistan legal"><div class="card-top"><div class="card-icon">⚖️</div><h3>Sector Specialist – Law</h3></div><p>Ministry of Planning, Development &amp; Special Initiatives • Pakistan • Official NJP listing shows closing date 18 December 2026.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="sector specialist financial analyst finance ministry planning pakistan"><div class="card-top"><div class="card-icon">📊</div><h3>Sector Specialist – Financial Analyst</h3></div><p>Ministry of Planning, Development &amp; Special Initiatives • Pakistan • Official NJP listing shows closing date 18 December 2026.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="sector specialist human resource HR ministry planning pakistan"><div class="card-top"><div class="card-icon">👥</div><h3>Sector Specialist – Human Resources</h3></div><p>Ministry of Planning, Development &amp; Special Initiatives • Pakistan • Official NJP listing shows closing date 18 December 2026.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="urban infrastructure specialist engineering planning pakistan"><div class="card-top"><div class="card-icon">🏗️</div><h3>Urban Infrastructure Specialist</h3></div><p>Ministry of Planning, Development &amp; Special Initiatives • Pakistan • Official NJP listing shows closing date 18 December 2026.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="land management resettlement specialist pakistan government"><div class="card-top"><div class="card-icon">🌱</div><h3>Land Management &amp; Resettlement Specialist</h3></div><p>Ministry of Planning, Development &amp; Special Initiatives • Pakistan • Check the current deadline and qualifications on NJP.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live?page=1" target="_blank" rel="noopener noreferrer">Open Official NJP Listing ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="national jobs portal NJP Pakistan federal government jobs live vacancies"><div class="card-top"><div class="card-icon">🏛️</div><h3>National Jobs Portal – Live Vacancies</h3></div><p>Pakistan Government's official recruitment portal. Browse the current vacancy list, open each job notice and follow its application instructions. This is a live listing page, not one individual vacancy.</p><a class="apply" href="https://www.njp.gov.pk/jobs/live" target="_blank" rel="noopener noreferrer">Browse Live Government Jobs ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="KPPSC Khyber Pakhtunkhwa public service commission jobs apply"><div class="card-top"><div class="card-icon">📑</div><h3>KP Public Service Commission</h3></div><p>Official KPPSC advertisements, eligibility details and online application portal. Search for the exact post before applying.</p><a class="apply" href="https://www.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">Visit KPPSC Official Site ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="ETEA Khyber Pakhtunkhwa recruitment testing jobs"><div class="card-top"><div class="card-icon">🎓</div><h3>ETEA – KP Recruitment</h3></div><p>Official testing and recruitment information for participating departments in Khyber Pakhtunkhwa.</p><a class="apply" href="https://etea.edu.pk/" target="_blank" rel="noopener noreferrer">Visit ETEA Official Site ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="FPSC federal public service commission Pakistan government jobs"><div class="card-top"><div class="card-icon">📋</div><h3>Federal Public Service Commission</h3></div><p>Federal government recruitment advertisements, examination schedules and application information.</p><a class="apply" href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener noreferrer">Visit FPSC Official Site ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="PPSC Punjab public service commission jobs"><div class="card-top"><div class="card-icon">🏢</div><h3>Punjab Public Service Commission</h3></div><p>Punjab government recruitment notices and official application information.</p><a class="apply" href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener noreferrer">Visit PPSC Official Site ↗</a></article>
+        <article class="job-card" data-region="pakistan" data-keywords="OEC overseas employment corporation Pakistan foreign jobs"><div class="card-top"><div class="card-icon">✈️</div><h3>Overseas Employment Corporation</h3></div><p>Government of Pakistan overseas recruitment advertisements and application information.</p><a class="apply" href="https://oec.gov.pk/" target="_blank" rel="noopener noreferrer">Visit OEC Official Site ↗</a></article>
+      </div>
+    </section>
 
-<p class="tagline">
-Your Gateway to Job Opportunities in Pakistan, Gulf and Around the World.
-</p>
+    <section id="gulf">
+      <div class="section-head"><div><h2>🌴 Gulf Countries Jobs</h2><p>Separate Gulf section: Saudi Arabia, UAE, Qatar and other regional opportunities.</p></div></div>
+      <div class="grid">
+        <article class="job-card" data-region="gulf" data-keywords="commercial director saudi arabia riyadh KBR management business"><div class="card-top"><div class="card-icon">🇸🇦</div><h3>Commercial Director – Riyadh</h3></div><p>KBR • Riyadh, Saudi Arabia • Listed among KBR's Middle East live roles. Open the employer's live list to review requirements and apply.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="mechanical technician jubail saudi arabia KBR"><div class="card-top"><div class="card-icon">🔧</div><h3>Mechanical Technician I – Jubail</h3></div><p>KBR • Jubail, Saudi Arabia • Role shown on the employer's Middle East vacancy list. Confirm current status before applying.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="electrical planner al jubail saudi arabia KBR engineering"><div class="card-top"><div class="card-icon">⚡</div><h3>Electrical Planner – Al-Jubail</h3></div><p>KBR • Saudi Arabia • Listed on the official Middle East careers page. Check the employer's page for the current vacancy details.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="principal contracts engineer UAE abu dhabi KBR"><div class="card-top"><div class="card-icon">🇦🇪</div><h3>Principal Contracts Engineer – UAE</h3></div><p>KBR • Abu Dhabi, United Arab Emirates • Role shown on KBR's Middle East live vacancies list.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="senior piping engineer Abu Dhabi UAE KBR"><div class="card-top"><div class="card-icon">🛠️</div><h3>Senior Piping Engineer – Abu Dhabi</h3></div><p>KBR • UAE • Engineering vacancy listed on the employer's official Middle East careers page.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="medical coordinator Abu Dhabi UAE KBR healthcare"><div class="card-top"><div class="card-icon">🩺</div><h3>Medical Coordinator – Abu Dhabi</h3></div><p>KBR • UAE • Support-services role shown on the official regional vacancy list.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="instrument technician Qatar Doha KBR technician"><div class="card-top"><div class="card-icon">🇶🇦</div><h3>Instrument Technician – Qatar</h3></div><p>KBR • Doha, Qatar • Technician role shown on the employer's Middle East careers list. Confirm the job notice before applying.</p><a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">KBR Official Live Jobs ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="Emirates airline UAE Dubai jobs careers official"><div class="card-top"><div class="card-icon">✈️</div><h3>Emirates Group – UAE Careers</h3></div><p>Official Emirates Group careers website. Search current airline, airport, customer service and corporate vacancies.</p><a class="apply" href="https://www.emiratesgroupcareers.com/" target="_blank" rel="noopener noreferrer">Emirates Official Careers ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="Saudi Arabia jobs careers search gulf"><div class="card-top"><div class="card-icon">🇸🇦</div><h3>Saudi Arabia – Job Search</h3></div><p>Search vacancies by employer, occupation and city. Check employer identity and visa terms before applying.</p><a class="apply" href="https://www.bayt.com/en/saudi-arabia/jobs/" target="_blank" rel="noopener noreferrer">Browse Saudi Job Listings ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="UAE jobs Dubai Abu Dhabi careers search"><div class="card-top"><div class="card-icon">🇦🇪</div><h3>UAE – Job Search</h3></div><p>Search vacancies in Dubai, Abu Dhabi and other Emirates. Verify each employer and vacancy independently.</p><a class="apply" href="https://www.bayt.com/en/uae/jobs/" target="_blank" rel="noopener noreferrer">Browse UAE Job Listings ↗</a></article>
+        <article class="job-card" data-region="gulf" data-keywords="Qatar Doha jobs career search"><div class="card-top"><div class="card-icon">🇶🇦</div><h3>Qatar – Job Search</h3></div><p>Search opportunities in Doha and across Qatar. This link opens a job-search portal, not a single employer vacancy.</p><a class="apply" href="https://www.bayt.com/en/qatar/jobs/" target="_blank" rel="noopener noreferrer">Browse Qatar Job Listings ↗</a></article>
+      </div>
+    </section>
 
-<div class="hero-actions">
-<a class="btn btn-primary" href="#jobs">Explore Jobs</a>
-<a class="btn btn-outline" href="#contact">Contact Management</a>
-<a class="btn btn-facebook" href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">📘 Follow on Facebook</a>
-</div>
+    <section id="world">
+      <div class="section-head"><div><h2>🇪🇺 Europe & Worldwide Jobs</h2><p>European public employment services and international employer career portals.</p></div></div>
+      <div class="grid">
+        <article class="job-card" data-region="world" data-keywords="EURES Europe European Union job search daily vacancies"><div class="card-top"><div class="card-icon">🇪🇺</div><h3>EURES – European Job Search</h3></div><p>European Labour Authority job network. Search by country, region, occupation and contract type. Its vacancy database is updated daily; non-EU work-permit rules still apply.</p><a class="apply" href="https://europa.eu/eures/" target="_blank" rel="noopener noreferrer">Open Official EURES ↗</a></article>
+        <article class="job-card" data-region="world" data-keywords="EPSO European Union institutions careers jobs"><div class="card-top"><div class="card-icon">🏛️</div><h3>EU Institutions – EPSO Careers</h3></div><p>Official recruitment information for jobs and competitions in European Union institutions. Check nationality and eligibility requirements for each competition.</p><a class="apply" href="https://eu-careers.europa.eu/en" target="_blank" rel="noopener noreferrer">Open Official EU Careers ↗</a></article>
+        <article class="job-card" data-region="world" data-keywords="United Kingdom UK government find a job jobs"><div class="card-top"><div class="card-icon">🇬🇧</div><h3>United Kingdom – Find a Job</h3></div><p>UK government job-search service for vacancies in England, Scotland and Wales. Check right-to-work and visa requirements.</p><a class="apply" href="https://www.gov.uk/find-a-job" target="_blank" rel="noopener noreferrer">Open GOV.UK Job Search ↗</a></article>
+        <article class="job-card" data-region="world" data-keywords="World Health Organization WHO careers jobs health"><div class="card-top"><div class="card-icon">🩺</div><h3>World Health Organization Careers</h3></div><p>Official WHO recruitment portal. Search global health, administration, technical and programme vacancies.</p><a class="apply" href="https://www.who.int/careers" target="_blank" rel="noopener noreferrer">Open WHO Careers ↗</a></article>
+        <article class="job-card" data-region="world" data-keywords="international jobs LinkedIn jobs search worldwide"><div class="card-top"><div class="card-icon">🔗</div><h3>LinkedIn – International Jobs</h3></div><p>Search international vacancies and open the employer's own career page before submitting an application.</p><a class="apply" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">Search LinkedIn Jobs ↗</a></article>
+      </div>
+    </section>
 
-</div>
-</header>
+    <div class="notice"><strong>Important safety notice:</strong> My Global Jobs shares links to external job portals. Vacancies and deadlines can change. Always re-check each vacancy, eligibility criteria and closing date on the employer or official recruitment website before applying. Never pay an unverified person for a job offer. We do not guarantee employment or selection.</div>
 
-<nav aria-label="Main navigation">
-<div class="nav-inner">
-<a href="#home">Home</a>
-<a href="#jobs">Search Jobs</a>
-<a href="#pakistan">Pakistan</a>
-<a href="#international">International</a>
-<a href="#contact">Contact</a>
-<a href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">Facebook Page ↗</a>
-</div>
-</nav>
+    <section class="contact" id="contact">
+      <h2>Contact & Management</h2>
+      <div class="name">Shehzad Khan</div>
+      <p><strong>Founder &amp; Owner – My Global Jobs</strong></p>
+      <p>Management Officer</p>
+      <p style="margin-top:12px"><strong>WhatsApp: 0312 9438890</strong></p>
+      <a class="wa" href="https://wa.me/923129438890" target="_blank" rel="noopener noreferrer">🟢 Chat on WhatsApp</a>
+    </section>
+  </main>
 
-<main>
+  <footer>
+    <div>© <span id="year"></span> My Global Jobs. All rights reserved.</div>
+    <div>Sharing job information responsibly • <a href="#contact">Contact Management</a> • <a href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">My Global Jobs on Facebook</a></div>
+  </footer>
+  <a class="float-wa" href="https://wa.me/923129438890" target="_blank" rel="noopener noreferrer" aria-label="Contact My Global Jobs on WhatsApp">🟢 WhatsApp</a>
 
-<section class="welcome">
-<h2>Find Your Next Opportunity</h2>
-<p>
-Welcome to My Global Jobs. Explore Pakistan, Saudi Arabia,
-Qatar, UAE and worldwide career opportunities.
-Search jobs and visit the application websites directly.
-</p>
-</section>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    const searchInput = document.getElementById('jobSearch');
+    const regionFilter = document.getElementById('regionFilter');
+    const searchBtn = document.getElementById('searchBtn');
 
-<section id="jobs">
-<div class="section-head">
-<div>
-<h2>Search Jobs</h2>
-<p>Search by job title, country, department or profession.</p>
-</div>
-</div>
+    function filterCards() {
+      const term = searchInput.value.trim().toLowerCase();
+      const region = regionFilter.value;
+      let shown = 0;
+      document.querySelectorAll('.job-card').forEach(card => {
+        const searchableText = (card.innerText + ' ' + (card.dataset.keywords || '')).toLowerCase();
+        const matchesText = searchableText.includes(term);
+        const matchesRegion = region === 'all' || card.dataset.region === region;
+        const visible = matchesText && matchesRegion;
+        card.style.display = visible ? 'flex' : 'none';
+        if (visible) shown++;
+      });
 
-<div class="search-panel">
-<input id="jobSearch" type="search"
-placeholder="Search Accountant, Engineer, Qatar, Forest..."
-aria-label="Search jobs">
+      document.querySelectorAll('.empty').forEach(el => el.remove());
+      const status = document.getElementById('searchStatus');
+      if (status) {
+        status.textContent = shown === 0
+          ? 'No matching jobs found. Try another keyword or region.'
+          : `Showing ${shown} job listing${shown === 1 ? '' : 's'}.`;
+      }
 
-<select id="regionFilter" aria-label="Filter jobs">
-<option value="all">All Countries</option>
-<option value="pakistan">Pakistan</option>
-<option value="international">International</option>
-</select>
+      if (shown === 0) {
+        const targets = region === 'pakistan' ? ['#pakistan .grid']
+          : region === 'gulf' ? ['#gulf .grid']
+          : region === 'world' ? ['#world .grid']
+          : ['#pakistan .grid', '#gulf .grid', '#world .grid'];
+        const target = document.querySelector(targets[0]);
+        if (target) {
+          const empty = document.createElement('div');
+          empty.className = 'empty';
+          empty.style.display = 'block';
+          empty.textContent = 'No matching jobs found. Please try a different search.';
+          target.appendChild(empty);
+        }
+      }
+    }
 
-<button type="button" id="searchBtn">Search</button>
-</div>
-</section>
+    searchBtn.addEventListener('click', filterCards);
+    searchInput.addEventListener('input', filterCards);
+    regionFilter.addEventListener('change', filterCards);
+    searchInput.addEventListener('keydown', event => { if (event.key === 'Enter') filterCards(); });
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-<section id="pakistan">
-<div class="section-head">
-<div>
-<h2>🇵🇰 Latest Pakistan Jobs</h2>
-<p>Government and departmental vacancies.</p>
-</div>
-</div>
+    // Public, read-only Supabase connection. RLS must allow anon SELECT on public.jobs.
+    const SUPABASE_URL = 'https://hzcpkhasxyptldltnylr.supabase.co';
+    const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_cslFG4CWpjHQGPe4z17t0w_HACdOVLx';
 
-<div class="grid">
+    function pick(job, names) {
+      for (const name of names) {
+        const value = job && job[name];
+        if (value !== null && value !== undefined && String(value).trim() !== '') return value;
+      }
+      return '';
+    }
 
-<article class="job-card" data-region="pakistan"
-data-keywords="accountant sub accountant finance commerce business administration mba kpk">
-<div class="card-top">
-<div class="card-icon">💼</div>
-<h3>Sub Accountant – 49 Posts</h3>
-</div>
-<p>KP Finance Department • BPS-16 • Commerce / Business Administration / MBA. Listed last date: 17 December 2026.</p>
-<a class="apply" href="https://apply.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
+    function classifyRegion(job) {
+      const place = `${pick(job, ['country','location','city','region'])}`.toLowerCase();
+      if (/pakistan|islamabad|karachi|lahore|peshawar|bannu|rawalpindi/.test(place)) return 'pakistan';
+      if (/saudi|uae|united arab emirates|qatar|kuwait|bahrain|oman|riyadh|dubai|doha|abu dhabi|jeddah|muscat/.test(place)) return 'gulf';
+      return 'world';
+    }
 
-<article class="job-card" data-region="pakistan"
-data-keywords="forest forestry sub divisional forest officer kpk">
-<div class="card-top">
-<div class="card-icon">🌲</div>
-<h3>Sub Divisional Forest Officer</h3>
-</div>
-<p>KP Forest Department • 21 Posts • BPS-17 • Relevant Forestry degree. Listed last date: 17 December 2026.</p>
-<a class="apply" href="https://apply.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
+    function safeHttpUrl(value) {
+      try {
+        const url = new URL(String(value));
+        return (url.protocol === 'https:' || url.protocol === 'http:') ? url.href : null;
+      } catch (_) { return null; }
+    }
 
-<article class="job-card" data-region="pakistan"
-data-keywords="wildlife zoology forest officer kpk">
-<div class="card-top">
-<div class="card-icon">🐾</div>
-<h3>Sub Divisional Wildlife Officer</h3>
-</div>
-<p>KP Wildlife Department • 17 Posts • BPS-17 • Relevant Wildlife / Forestry / Zoology qualifications. Listed last date: 17 December 2026.</p>
-<a class="apply" href="https://apply.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
+    function addDatabaseJob(job) {
+      const status = String(pick(job, ['status','job_status','publication_status'])).toLowerCase();
+      if (/closed|expired|inactive|draft|rejected|deleted/.test(status)) return;
 
-<article class="job-card" data-region="pakistan"
-data-keywords="gis specialist computer science kpk government">
-<div class="card-top">
-<div class="card-icon">🗺️</div>
-<h3>GIS Specialist</h3>
-</div>
-<p>KP Government • 1 Post • BPS-17 • GIS or eligible Computer Science qualification. Listed last date: 17 December 2026.</p>
-<a class="apply" href="https://apply.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
+      const title = pick(job, ['title','job_title','position','name']) || 'Job Opportunity';
+      const company = pick(job, ['company','company_name','employer','organization']);
+      const location = pick(job, ['location','city']);
+      const country = pick(job, ['country','region']);
+      const category = pick(job, ['category','job_category','sector']);
+      const description = pick(job, ['description','job_description','details','requirements']);
+      const deadline = pick(job, ['deadline','closing_date','last_date','application_deadline']);
+      const applyUrl = safeHttpUrl(pick(job, ['apply_link','apply_url','application_url','application_link','apply now']));
+      const sourceUrl = safeHttpUrl(pick(job, ['source_url','source_link','advertisement_url','official_link','job_url']));
+      const id = String(pick(job, ['id','job_id']) || `${title}-${company}-${location}`);
+      const region = classifyRegion({country,location});
+      const section = document.querySelector(`#${region} .grid`);
+      if (!section || document.querySelector(`[data-db-job-id="${CSS.escape(id)}"]`)) return;
 
-<article class="job-card" data-region="pakistan"
-data-keywords="assistant director forestry sociology management kpk">
-<div class="card-top">
-<div class="card-icon">📋</div>
-<h3>Assistant Director – Forestry Department</h3>
-</div>
-<p>KP Government • 3 Posts • BPS-17 • Master's in listed relevant subjects. Listed last date: 17 December 2026.</p>
-<a class="apply" href="https://apply.kppsc.gov.pk/" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
+      const card = document.createElement('article');
+      card.className = 'job-card database-job';
+      card.dataset.region = region;
+      card.dataset.dbJobId = id;
+      card.dataset.keywords = [title,company,location,country,category,description].filter(Boolean).join(' ');
 
-</div>
-</section>
+      const top = document.createElement('div'); top.className = 'card-top';
+      const icon = document.createElement('div'); icon.className = 'card-icon';
+      icon.textContent = region === 'pakistan' ? '🇵🇰' : region === 'gulf' ? '🌴' : '🌍';
+      const heading = document.createElement('h3'); heading.textContent = title;
+      top.append(icon, heading);
 
-<section id="international">
-<div class="section-head">
-<div>
-<h2>🌍 Latest International & Gulf Jobs</h2>
-<p>Qatar, Saudi Arabia and international opportunities.</p>
-</div>
-</div>
+      const details = document.createElement('p');
+      details.textContent = [company,location,country,category,description,deadline ? `Closing date: ${deadline}` : ''].filter(Boolean).join(' • ');
+      card.append(top, details);
 
-<div class="grid">
+      if (applyUrl) {
+        const link = document.createElement('a'); link.className = 'apply'; link.href = applyUrl;
+        link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Apply Online ↗'; card.append(link);
+      }
+      if (sourceUrl && sourceUrl !== applyUrl) {
+        const source = document.createElement('a'); source.className = 'apply'; source.href = sourceUrl;
+        source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = 'Original Advertisement / Source ↗';
+        source.style.marginTop = '8px'; card.append(source);
+      }
+      if (!applyUrl && !sourceUrl) {
+        const note = document.createElement('p'); note.textContent = 'Application link has not been provided yet.'; card.append(note);
+      }
+      section.prepend(card);
+    }
 
-<article class="job-card" data-region="international"
-data-keywords="qatar doha airfield ground lighting manager engineering electrical airport">
-<div class="card-top">
-<div class="card-icon">🇶🇦</div>
-<h3>Airfield Ground Lighting Manager</h3>
-</div>
-<p>Qatar Airways • Doha, Qatar • Engineering degree and 6+ years' relevant experience. Listed closing date: 23 December 2026.</p>
-<a class="apply" href="https://aa115.taleo.net/careersection/QA_External_CS/jobapply.ftl?lang=en&job=233582" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
-
-<article class="job-card" data-region="international"
-data-keywords="qatar doha contracts manager legal commercial management">
-<div class="card-top">
-<div class="card-icon">🇶🇦</div>
-<h3>Contracts Manager – Legal & Commercial</h3>
-</div>
-<p>Qatar Airways • Doha, Qatar • Management / Legal / Commercial. Listed closing date: 16 December 2026.</p>
-<a class="apply" href="https://careers.qatarairways.com/global/JobDetail/Contracts-Manager-Legal-and-Commercial/69764" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
-
-<article class="job-card" data-region="international"
-data-keywords="qatar energy lng process safety risk engineer specialist">
-<div class="card-top">
-<div class="card-icon">⚙️</div>
-<h3>Process Safety & Risk Engineer Specialist</h3>
-</div>
-<p>QatarEnergy LNG • Doha, Qatar • Engineering and process safety.</p>
-<a class="apply" href="https://careers.qatarenergylng.qa/job/Doha-Process-Safety-%26amp%3B-Risk-Eng_-Specialist/1463790233/" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
-
-<article class="job-card" data-region="international"
-data-keywords="saudi arabia jubail kbr qaqc electrical engineer">
-<div class="card-top">
-<div class="card-icon">🇸🇦</div>
-<h3>QA/QC Electrical Engineer</h3>
-</div>
-<p>KBR • Jubail, Saudi Arabia • Electrical engineering / Quality Control. Check current vacancy details.</p>
-<a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
-
-<article class="job-card" data-region="international"
-data-keywords="qatar doha kbr electrical supervisor">
-<div class="card-top">
-<div class="card-icon">🇶🇦</div>
-<h3>Electrical Supervisor</h3>
-</div>
-<p>KBR • Doha, Qatar • Electrical supervision. Check current vacancy details.</p>
-<a class="apply" href="https://jobs.kbr.com/location-middle-east.html" target="_blank" rel="noopener noreferrer">View Job & Apply ↗</a>
-</article>
-
-</div>
-</section>
-
-<div class="notice">
-<strong>Job Information:</strong>
-My Global Jobs provides job information and external application links.
-Vacancy availability, eligibility and closing dates are subject to the
-employer's official website.
-</div>
-
-<section class="contact" id="contact">
-<h2>Contact & Management</h2>
-<div class="name">Shehzad Khan</div>
-<p><strong>Founder & Owner – My Global Jobs</strong></p>
-<p>Management Officer</p>
-<p style="margin-top:12px">
-<strong>WhatsApp: 0312 9438890</strong>
-</p>
-<a class="wa" href="https://wa.me/923129438890" target="_blank" rel="noopener noreferrer">🟢 Chat on WhatsApp</a>
-<a class="facebook" href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">📘 Visit Facebook Page</a>
-</section>
-
-</main>
-
-<footer>
-<div>© <span id="year"></span> My Global Jobs. All Rights Reserved.</div>
-<div>Pakistan • Gulf • Worldwide Jobs</div>
-<div class="footer-links">
-<a href="#contact">Contact Management</a>
-<a href="https://www.facebook.com/share/1JS2rJkA2K/" target="_blank" rel="noopener noreferrer">Facebook Page</a>
-<a href="https://sk479603-ctrl.github.io/My-Global-Jobs/" target="_blank" rel="noopener noreferrer">Visit Website</a>
-</div>
-</footer>
-
-<a class="float-wa" href="https://wa.me/923129438890"
-target="_blank" rel="noopener noreferrer"
-aria-label="Contact My Global Jobs on WhatsApp">🟢 WhatsApp</a>
-
-<script>
-const searchInput = document.getElementById("jobSearch");
-const regionFilter = document.getElementById("regionFilter");
-const searchBtn = document.getElementById("searchBtn");
-const cards = [...document.querySelectorAll(".job-card")];
-
-function filterCards() {
-  const term = searchInput.value.trim().toLowerCase();
-  const region = regionFilter.value;
-  let shown = 0;
-
-  cards.forEach(card => {
-    const text = (
-      card.innerText + " " + card.dataset.keywords
-    ).toLowerCase();
-
-    const matchesText = text.includes(term);
-    const matchesRegion =
-      region === "all" || card.dataset.region === region;
-
-    const visible = matchesText && matchesRegion;
-    card.style.display = visible ? "flex" : "none";
-
-    if (visible) shown++;
-  });
-
-  document.querySelectorAll(".empty").forEach(el => el.remove());
-
-  if (shown === 0) {
-    const empty = document.createElement("div");
-    empty.className = "empty";
-    empty.style.display = "block";
-    empty.textContent = "No matching jobs found. Try another search.";
-
-    const target =
-      region === "pakistan" ? "#pakistan .grid" :
-      region === "international" ? "#international .grid" :
-      "#jobs";
-
-    document.querySelector(target).appendChild(empty);
-  }
-}
-
-searchBtn.addEventListener("click", filterCards);
-searchInput.addEventListener("input", filterCards);
-regionFilter.addEventListener("change", filterCards);
-
-searchInput.addEventListener("keydown", event => {
-  if (event.key === "Enter") filterCards();
-});
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
-
+    async function loadDatabaseJobs() {
+      if (!window.supabase || !SUPABASE_URL || !SUPABASE_PUBLISHABLE_KEY) return;
+      try {
+        const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+        // The existing table is public.jobs (lowercase). SELECT * avoids assuming column names.
+        const { data, error } = await client.from('jobs').select('*').limit(500);
+        if (error) throw error;
+        (data || []).forEach(addDatabaseJob);
+        filterCards();
+        console.info(`My Global Jobs: ${data?.length || 0} database records loaded.`);
+      } catch (error) {
+        console.warn('My Global Jobs: database listings could not be loaded. Check public.jobs and its public read policy.', error.message || error);
+      }
+    }
+    loadDatabaseJobs();
+  </script>
 </body>
 </html>
